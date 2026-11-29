@@ -6,7 +6,7 @@
     "established_at": "2026-11-22T12:59:21+08:00",
     "suppressed_count": 26
   },
-  "updated_at": "2026-11-29T06:59:05+08:00",
+  "updated_at": "2026-11-30T07:02:30+08:00",
   "items": {
     "ddc942c524c1112b": {
       "source_id": "sspai",
@@ -1017,7 +1017,7 @@
       "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
       "published": "2026-11-27T08:10:30+08:00",
       "first_seen": "2026-11-28T07:11:48+08:00",
-      "last_seen": "2026-11-29T06:58:47+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
       "status": "notified",
       "notified_at": "2026-11-28T07:12:05+08:00",
       "suppressed_reason": null
@@ -1030,7 +1030,7 @@
       "link": "https://sspai.com/post/119651",
       "published": "2026-11-28T11:30:00+08:00",
       "first_seen": "2026-11-29T06:58:47+08:00",
-      "last_seen": "2026-11-29T06:58:47+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
       "status": "notified",
       "notified_at": "2026-11-29T06:59:05+08:00",
       "suppressed_reason": null
@@ -1043,7 +1043,7 @@
       "link": "https://sspai.com/post/119686",
       "published": "2026-11-28T08:47:47+08:00",
       "first_seen": "2026-11-29T06:58:47+08:00",
-      "last_seen": "2026-11-29T06:58:47+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
       "status": "notified",
       "notified_at": "2026-11-29T06:59:05+08:00",
       "suppressed_reason": null
@@ -1125,18 +1125,109 @@
       "status": "notified",
       "notified_at": "2026-11-29T06:59:05+08:00",
       "suppressed_reason": null
+    },
+    "44eee1786e8338c9": {
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "link": "https://sspai.com/post/119133",
+      "published": "2026-11-29T15:54:33+08:00",
+      "first_seen": "2026-11-30T07:02:13+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-11-30T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "51a0b895ebbd830d": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "PS5 版《GTA6》“错误代码 CE-108255-1”等崩溃情况持续发酵，索尼破例放宽游戏退款政策",
+      "link": "https://www.ithome.com/1/034/251.htm",
+      "published": "2026-11-30T06:59:16+08:00",
+      "first_seen": "2026-11-30T07:02:13+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-11-30T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "fbe00fbabf6852ea": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份",
+      "link": "https://www.ithome.com/1/034/250.htm",
+      "published": "2026-11-30T06:55:45+08:00",
+      "first_seen": "2026-11-30T07:02:13+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-11-30T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "624260b54f6fd7d8": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "天文学家在月球表面下发现巨大隧道证据",
+      "link": "https://www.solidot.org/story?sid=86022",
+      "published": "2026-11-29T20:44:08+08:00",
+      "first_seen": "2026-11-30T07:02:13+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-11-30T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "07979423b08f3df9": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+      "link": "https://www.solidot.org/story?sid=86021",
+      "published": "2026-11-29T20:00:22+08:00",
+      "first_seen": "2026-11-30T07:02:13+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-11-30T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "5c2e71f119fad436": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》",
+      "link": "https://www.appinn.com/eggs-261127/",
+      "published": "2026-11-29T17:45:13+08:00",
+      "first_seen": "2026-11-30T07:02:13+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-11-30T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "db76cce6f0f55b77": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper",
+      "link": "https://www.appinn.com/telemetrycleaner/",
+      "published": "2026-11-29T17:15:13+08:00",
+      "first_seen": "2026-11-30T07:02:13+08:00",
+      "last_seen": "2026-11-30T07:02:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-11-30T07:02:30+08:00",
+      "suppressed_reason": null
     }
   },
   "sources": {
     "sspai": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T06:58:47+08:00",
+      "last_success_at": "2026-11-30T07:02:13+08:00",
       "last_failure_at": "2026-11-21T23:47:30+08:00",
       "last_alert_at": "2026-11-21T23:47:44+08:00",
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-11-29T06:58:47+08:00",
+      "last_attempt_at": "2026-11-30T07:02:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": "2026-11-21T23:47:44+08:00",
@@ -1144,13 +1235,13 @@
     },
     "ithome": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T06:58:47+08:00",
+      "last_success_at": "2026-11-30T07:02:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-11-29T06:58:47+08:00",
+      "last_attempt_at": "2026-11-30T07:02:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1158,13 +1249,13 @@
     },
     "solidot": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T06:58:47+08:00",
+      "last_success_at": "2026-11-30T07:02:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-11-29T06:58:47+08:00",
+      "last_attempt_at": "2026-11-30T07:02:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1172,13 +1263,13 @@
     },
     "appinn": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T06:58:47+08:00",
+      "last_success_at": "2026-11-30T07:02:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-11-29T06:58:47+08:00",
+      "last_attempt_at": "2026-11-30T07:02:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1186,13 +1277,13 @@
     },
     "ruanyifeng": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-11-29T06:58:47+08:00",
+      "last_success_at": "2026-11-30T07:02:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-11-29T06:58:47+08:00",
+      "last_attempt_at": "2026-11-30T07:02:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1200,8 +1291,8 @@
     }
   },
   "last_run": {
-    "at": "2026-11-29T06:58:47+08:00",
-    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/46199297178",
+    "at": "2026-11-30T07:02:13+08:00",
+    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/46321042208",
     "event": "schedule",
     "manual_dispatch": false,
     "push_mode": "on",
@@ -1220,8 +1311,8 @@
     "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/44921031669"
   },
   "last_notify": {
-    "at": "2026-11-29T06:59:05+08:00",
-    "count": 8,
+    "at": "2026-11-30T07:02:30+08:00",
+    "count": 7,
     "reason": "ok"
   }
 }

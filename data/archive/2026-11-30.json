@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T07:02:13+08:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "51a0b895ebbd830d",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "PS5 版《GTA6》“错误代码 CE-108255-1”等崩溃情况持续发酵，索尼破例放宽游戏退款政策",
+      "link": "https://www.ithome.com/1/034/251.htm",
+      "summary": "IT之家 11 月 30 日消息，对于部分玩家而言，漫长等待《GTA 6》PS5 版发售的过程最终以失望告终。由于游戏持续崩溃，索尼 PlayStation Store 已开始为部分玩家办理退款。     与 Steam 不同，PlayStation Store 用户很少能够获得数字版游戏退款。Valve 允许玩家在购…",
+      "author": "",
+      "published": "2026-11-30T06:59:16+08:00",
+      "first_collected_at": "2026-11-30T07:02:13+08:00"
+    },
+    {
+      "id": "fbe00fbabf6852ea",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "Linux 7.4 内核安全漏洞报告流程文档完成改写：建议新手一开始只提交一份",
+      "link": "https://www.ithome.com/1/034/250.htm",
+      "summary": "IT之家 11 月 30 日消息，就在 Linux 7.4-rc5 版本即将于今天晚些时候发布之前，一份关于内核安全漏洞报告流程的文档刚刚完成了改写。     维利 · 塔罗（Willy Tarreau）重写了  security-bugs.rst  这份文档，内容说明什么情况算安全漏洞、如何为上流内核开发者准备安全漏…",
+      "author": "",
+      "published": "2026-11-30T06:55:45+08:00",
+      "first_collected_at": "2026-11-30T07:02:13+08:00"
+    }
+  ]
+}

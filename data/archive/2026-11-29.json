@@ -1,8 +1,68 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T06:58:47+08:00",
-  "count": 1,
+  "updated_at": "2026-11-30T07:02:13+08:00",
+  "count": 6,
   "items": [
+    {
+      "id": "624260b54f6fd7d8",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "天文学家在月球表面下发现巨大隧道证据",
+      "link": "https://www.solidot.org/story?sid=86022",
+      "summary": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NAS…",
+      "author": "",
+      "published": "2026-11-29T20:44:08+08:00",
+      "first_collected_at": "2026-11-30T07:02:13+08:00"
+    },
+    {
+      "id": "07979423b08f3df9",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持",
+      "link": "https://www.solidot.org/story?sid=86021",
+      "summary": "WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的…",
+      "author": "",
+      "published": "2026-11-29T20:00:22+08:00",
+      "first_collected_at": "2026-11-30T07:02:13+08:00"
+    },
+    {
+      "id": "5c2e71f119fad436",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "本周赛博领鸡蛋（11.27~12.3）：《面包和年糕》《小贴纸故事》《火之石 – 放置点击英雄RPG》",
+      "link": "https://www.appinn.com/eggs-261127/",
+      "summary": "本周赛博领鸡蛋 Epic 送出 2 款游戏和 1 份礼包：电脑端可领《面包和年糕 / Bread & Fred》，手机端可领《小贴纸故事 / A Tiny Sticker Tale》。《火之石",
+      "author": "青小蛙",
+      "published": "2026-11-29T17:45:13+08:00",
+      "first_collected_at": "2026-11-30T07:02:13+08:00"
+    },
+    {
+      "id": "db76cce6f0f55b77",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "TelemetryCleaner – 免 Root 卸载国行安卓手机里的隐私收集应用｜SystemHelper",
+      "link": "https://www.appinn.com/telemetrycleaner/",
+      "summary": "你知道吗？部分国行安卓手机中，预装了一些没有桌面图标、无法通过常规方式卸载的运营商应用。 这些系统应用会在后台收集用户手机信息，并上传手机号码、设备唯一标识、SIM 卡信息、基站位置、定位信息、已安装",
+      "author": "青小蛙",
+      "published": "2026-11-29T17:15:13+08:00",
+      "first_collected_at": "2026-11-30T07:02:13+08:00"
+    },
+    {
+      "id": "44eee1786e8338c9",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "link": "https://sspai.com/post/119133",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点",
+      "author": "Mac张",
+      "published": "2026-11-29T15:54:33+08:00",
+      "first_collected_at": "2026-11-30T07:02:13+08:00"
+    },
     {
       "id": "b54b94d460dfef71",
       "source_id": "ithome",
