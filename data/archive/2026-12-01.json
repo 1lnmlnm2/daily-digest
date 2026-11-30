@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T07:26:19+08:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "425920651c1fa38c",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "苹果 iOS 27.3 开发者预览版 Beta 3 发布：Siri AI 解锁视频新能力",
+      "link": "https://www.ithome.com/1/034/764.htm",
+      "summary": "IT之家 12 月 1 日消息，苹果今天（12 月 1 日）推送 iOS / iPadOS 27.3 Beta 3 开发者预览版，距离 Beta 2 更新发布相隔约 2 周时间，开发者可在“设置” → “通用” → “软件更新”中选择开发者测试版进行下载。正式版预估本月底发布。  IT之家查询苹果公司官方更新日志， 本…",
+      "author": "",
+      "published": "2026-12-01T07:11:21+08:00",
+      "first_collected_at": "2026-12-01T07:26:19+08:00"
+    },
+    {
+      "id": "96cc731b469babd7",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "OpenAI ChatGPT 6.2 Astra 检索海量史料，20 分钟破解尘封 200 年素描本作者之谜",
+      "link": "https://www.ithome.com/1/034/763.htm",
+      "summary": "IT之家 12 月 1 日消息，OpenAI 最新模型检索海量历史档案，仅用 20 分钟就找出一本描绘加拿大殖民风貌素描本的佚名创作者。历史学家马克 · 汉弗莱斯（Mark Humphries）向模型提出这项任务，并核验了该成果。他表示，这一发现展现出 AI 模型在数学、编程这类强确定性领域之外取得学术突破的潜力。…",
+      "author": "",
+      "published": "2026-12-01T07:01:35+08:00",
+      "first_collected_at": "2026-12-01T07:26:19+08:00"
+    }
+  ]
+}
