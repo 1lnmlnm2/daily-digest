@@ -1,8 +1,80 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T07:57:26+08:00",
-  "count": 2,
+  "updated_at": "2026-12-03T08:12:20+08:00",
+  "count": 8,
   "items": [
+    {
+      "id": "0202cc5288f38c6a",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
+      "link": "https://www.solidot.org/story?sid=86057",
+      "summary": "根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万年，但由于人类的活动它们正在加剧。正在发生的厄尔尼诺事件被认为是有记录以来最强的一次，目前还未达到峰值。工业化前的气候下…",
+      "author": "",
+      "published": "2026-12-02T23:21:00+08:00",
+      "first_collected_at": "2026-12-03T08:12:20+08:00"
+    },
+    {
+      "id": "bb69280789f6823c",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+      "link": "https://www.appinn.com/jiaotuai-61258/",
+      "summary": "兄弟们，最近我发现了个能白嫖顶级生图模型的渠道，不仅效果逆天，而且功能贼多，轻度使用几乎不需要花钱图片。 网站叫「椒图AI」，它是国内头一批上线的 AI 生图平台，记得在谷歌第一代香蕉模型上线前，这个",
+      "author": "青小蛙",
+      "published": "2026-12-02T18:03:56+08:00",
+      "first_collected_at": "2026-12-03T08:12:20+08:00"
+    },
+    {
+      "id": "049e934c9d6420d6",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "赛博领鸡蛋：POK – 支持 PS2、3DS、Wii 等 22 种游戏系统的 iPhone 模拟器",
+      "link": "https://www.appinn.com/pok-emulator/",
+      "summary": "又到了赛博领鸡蛋的时间。POK 是一款 iPhone、iPad 游戏模拟器，能玩 PS2、PSP、3DS、NDS、GBA、Wii、GameCube 等平台的游戏。12 月 2 日查看时，国区和美区 A",
+      "author": "青小蛙",
+      "published": "2026-12-02T17:55:18+08:00",
+      "first_collected_at": "2026-12-03T08:12:20+08:00"
+    },
+    {
+      "id": "8e5c1acf60829412",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+      "link": "https://sspai.com/post/119918",
+      "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等",
+      "author": "克莱德",
+      "published": "2026-12-02T17:31:00+08:00",
+      "first_collected_at": "2026-12-03T08:12:20+08:00"
+    },
+    {
+      "id": "58fd76847c17829a",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "入门到精通：从今天开始成为感冒专家",
+      "link": "https://sspai.com/post/84574",
+      "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。",
+      "author": "叁思Santh",
+      "published": "2026-12-02T14:55:00+08:00",
+      "first_collected_at": "2026-12-03T08:12:20+08:00"
+    },
+    {
+      "id": "a5061e1b97f015d5",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+      "link": "https://sspai.com/post/119867",
+      "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属",
+      "author": "ElijahLee",
+      "published": "2026-12-02T11:37:05+08:00",
+      "first_collected_at": "2026-12-03T08:12:20+08:00"
+    },
     {
       "id": "f48d4dbfbc010b11",
       "source_id": "ithome",
