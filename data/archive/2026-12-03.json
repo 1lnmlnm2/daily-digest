@@ -1,8 +1,80 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T08:12:20+08:00",
-  "count": 3,
+  "updated_at": "2026-12-04T08:00:37+08:00",
+  "count": 9,
   "items": [
+    {
+      "id": "cb258befa51340aa",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "水熊虫如何在无水条件下存活 30 年",
+      "link": "https://www.solidot.org/story?sid=86071",
+      "summary": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他…",
+      "author": "",
+      "published": "2026-12-03T22:16:25+08:00",
+      "first_collected_at": "2026-12-04T08:00:37+08:00"
+    },
+    {
+      "id": "fe22c1f94f501b5a",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+      "link": "https://sspai.com/post/119984",
+      "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和",
+      "author": "waychane",
+      "published": "2026-12-03T22:05:35+08:00",
+      "first_collected_at": "2026-12-04T08:00:37+08:00"
+    },
+    {
+      "id": "e59ac2cccadbb8a8",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "DARPA 测试轨道装配和制造",
+      "link": "https://www.solidot.org/story?sid=86070",
+      "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM…",
+      "author": "",
+      "published": "2026-12-03T22:00:58+08:00",
+      "first_collected_at": "2026-12-04T08:00:37+08:00"
+    },
+    {
+      "id": "a11834457e409315",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+      "link": "https://sspai.com/post/119988",
+      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有",
+      "author": "少数派编辑部",
+      "published": "2026-12-03T20:14:00+08:00",
+      "first_collected_at": "2026-12-04T08:00:37+08:00"
+    },
+    {
+      "id": "31c45d72c3474b98",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "AI 到底破解了什么？竟让 Anthropic、OpenAI 等八大科技巨头罕见发表联合声明",
+      "link": "https://www.appinn.com/ai-post-quantum-cryptography/",
+      "summary": "12 月 3 日更新：Cloudflare CEO 点名 RSA 和 ECC Cloudflare CEO Matthew Prince 在 X 上表示： 当有网友询问哪些系统可能受到影响时，他进一步",
+      "author": "青小蛙",
+      "published": "2026-12-03T15:53:36+08:00",
+      "first_collected_at": "2026-12-04T08:00:37+08:00"
+    },
+    {
+      "id": "5c8e6ef5ad4460cd",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+      "link": "https://sspai.com/post/119957",
+      "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。",
+      "author": "鸿苓",
+      "published": "2026-12-03T12:01:31+08:00",
+      "first_collected_at": "2026-12-04T08:00:37+08:00"
+    },
     {
       "id": "67e335c1c0a6e751",
       "source_id": "ithome",
