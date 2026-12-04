@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T07:12:09+08:00",
+  "count": 3,
+  "items": [
+    {
+      "id": "e4b1991bc66a39dd",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "派拉蒙遭黑客窃取 5.9TB 数据，员工认为公司信息保护不当对其发起集体诉讼",
+      "link": "https://www.ithome.com/1/037/321.htm",
+      "summary": "IT之家 12 月 5 日消息，据 Variety 报道，派拉蒙天空之舞（Paramount Skydancee，IT之家注：2025 年 8 月 7 日，全国娱乐、天空之舞传媒和派拉蒙全球合并后成立派拉蒙天空之舞公司）正面临一项拟议集体诉讼。相应诉讼指控该公司未能妥善保护员工个人信息，也没有及时通知数千名现任及前任员…",
+      "author": "",
+      "published": "2026-12-05T06:38:51+08:00",
+      "first_collected_at": "2026-12-05T07:12:09+08:00"
+    },
+    {
+      "id": "05ba4603494eb241",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "微软发布 Win11 26320.10137 等预览版更新：重新推送自动隐藏任务栏功能",
+      "link": "https://www.ithome.com/1/037/318.htm",
+      "summary": "IT之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，邀请 Beta 和 Experimental 频道的 Windows Insider 项目成员，测试适用于 Windows 11 的预览版更新。  本次推送的版本分别为：    Beta 通道（26H2）：Build 26320.10137    E…",
+      "author": "",
+      "published": "2026-12-05T06:38:10+08:00",
+      "first_collected_at": "2026-12-05T07:12:09+08:00"
+    },
+    {
+      "id": "768a802a3b5d7848",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "Bernie Sanders 呼吁对亿万富翁征税",
+      "link": "https://www.solidot.org/story?sid=86083",
+      "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95…",
+      "author": "",
+      "published": "2026-12-05T01:06:06+08:00",
+      "first_collected_at": "2026-12-05T07:12:09+08:00"
+    }
+  ]
+}
