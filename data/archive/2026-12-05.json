@@ -1,8 +1,68 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T07:12:09+08:00",
-  "count": 3,
+  "updated_at": "2026-12-06T06:59:35+08:00",
+  "count": 8,
   "items": [
+    {
+      "id": "f3eb48dcc9c3386d",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "比特币币值跌至 4.1 万美元左右",
+      "link": "https://www.solidot.org/story?sid=86088",
+      "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世界分为两类：一类只需要简单安装更新；另一类则必须先说服数百万陌生人达成共识。比特…",
+      "author": "",
+      "published": "2026-12-05T22:02:35+08:00",
+      "first_collected_at": "2026-12-06T06:59:35+08:00"
+    },
+    {
+      "id": "21db01e7337505d3",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "天问二号完成首次小行星采样",
+      "link": "https://www.solidot.org/story?sid=86087",
+      "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降并高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。…",
+      "author": "",
+      "published": "2026-12-05T21:30:48+08:00",
+      "first_collected_at": "2026-12-06T06:59:35+08:00"
+    },
+    {
+      "id": "3e38603ab12564e1",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+      "link": "https://sspai.com/prime/story/inside-release-notes-261205",
+      "summary": "本文为会员文章，出自 《单篇文章》 ，订阅后可。",
+      "author": "少数派编辑部",
+      "published": "2026-12-05T17:01:11+08:00",
+      "first_collected_at": "2026-12-06T06:59:35+08:00"
+    },
+    {
+      "id": "e11e53b0692cd55c",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+      "link": "https://sspai.com/post/120053",
+      "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。",
+      "author": "大大大K",
+      "published": "2026-12-05T15:57:37+08:00",
+      "first_collected_at": "2026-12-06T06:59:35+08:00"
+    },
+    {
+      "id": "31c45d72c3474b98",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "AI 到底破解了什么？八大科技巨头罕见发表联合声明，P-256 疑似被破解（12 月 5 日更新）",
+      "link": "https://www.appinn.com/ai-post-quantum-cryptography/",
+      "summary": "12 月 5 日更新：P-256 疑似被破解 密码学家 Bruce Schneier 在博客里补充说，一位他认为可靠的消息人士告诉他，椭圆曲线 P-256（secp256r1）已被破解。Schneie",
+      "author": "青小蛙",
+      "published": "2026-12-05T10:17:48+08:00",
+      "first_collected_at": "2026-12-06T06:59:35+08:00"
+    },
     {
       "id": "e4b1991bc66a39dd",
       "source_id": "ithome",
