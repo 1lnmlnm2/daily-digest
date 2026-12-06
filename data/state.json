@@ -6,7 +6,7 @@
     "established_at": "2026-11-22T12:59:21+08:00",
     "suppressed_count": 26
   },
-  "updated_at": "2026-12-06T06:59:54+08:00",
+  "updated_at": "2026-12-07T07:02:30+08:00",
   "items": {
     "ddc942c524c1112b": {
       "source_id": "sspai",
@@ -1797,7 +1797,7 @@
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
       "published": "2026-12-04T08:08:05+08:00",
       "first_seen": "2026-12-05T07:12:09+08:00",
-      "last_seen": "2026-12-06T06:59:35+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
       "status": "notified",
       "notified_at": "2026-12-05T07:12:27+08:00",
       "suppressed_reason": null
@@ -1810,7 +1810,7 @@
       "link": "https://sspai.com/prime/story/inside-release-notes-261205",
       "published": "2026-12-05T17:01:11+08:00",
       "first_seen": "2026-12-06T06:59:35+08:00",
-      "last_seen": "2026-12-06T06:59:35+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
       "status": "notified",
       "notified_at": "2026-12-06T06:59:54+08:00",
       "suppressed_reason": null
@@ -1823,7 +1823,7 @@
       "link": "https://sspai.com/post/120053",
       "published": "2026-12-05T15:57:37+08:00",
       "first_seen": "2026-12-06T06:59:35+08:00",
-      "last_seen": "2026-12-06T06:59:35+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
       "status": "notified",
       "notified_at": "2026-12-06T06:59:54+08:00",
       "suppressed_reason": null
@@ -1879,18 +1879,109 @@
       "status": "notified",
       "notified_at": "2026-12-06T06:59:54+08:00",
       "suppressed_reason": null
+    },
+    "95308c39e72d7fa6": {
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "link": "https://sspai.com/post/119330",
+      "published": "2026-12-06T15:16:26+08:00",
+      "first_seen": "2026-12-07T07:01:44+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-07T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "128d0c8cc870a037": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "索尼 PS4/PS5 游戏喜加一：《铲子骑士：口袋地牢》商店配置出错，导致可免费领取",
+      "link": "https://www.ithome.com/1/037/795.htm",
+      "published": "2026-12-07T06:42:59+08:00",
+      "first_seen": "2026-12-07T07:01:44+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-07T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "5acc4ef8bfbaf789": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "今日大雪：雪纷飞，仲冬始",
+      "link": "https://www.ithome.com/1/037/794.htm",
+      "published": "2026-12-07T00:02:04+08:00",
+      "first_seen": "2026-12-07T07:01:44+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-07T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "f9d004b116476d3d": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "ESA 寻求启动自己的载人航天计划",
+      "link": "https://www.solidot.org/story?sid=86091",
+      "published": "2026-12-07T00:38:01+08:00",
+      "first_seen": "2026-12-07T07:01:44+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-07T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "f9ee350633174089": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "考古学家称发现亚历山大大帝的陵墓",
+      "link": "https://www.solidot.org/story?sid=86090",
+      "published": "2026-12-07T00:00:58+08:00",
+      "first_seen": "2026-12-07T07:01:44+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-07T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "c861d1fc5be2bb52": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "S2Arm – 在安卓手机上，原生运行 Switch 游戏",
+      "link": "https://www.appinn.com/s2arm/",
+      "published": "2026-12-06T16:56:32+08:00",
+      "first_seen": "2026-12-07T07:01:44+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-07T07:02:30+08:00",
+      "suppressed_reason": null
+    },
+    "b1285a90b716a4ec": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能",
+      "link": "https://www.appinn.com/douyin-cli-47-to-9/",
+      "published": "2026-12-06T16:01:07+08:00",
+      "first_seen": "2026-12-07T07:01:44+08:00",
+      "last_seen": "2026-12-07T07:01:44+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-07T07:02:30+08:00",
+      "suppressed_reason": null
     }
   },
   "sources": {
     "sspai": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T06:59:35+08:00",
+      "last_success_at": "2026-12-07T07:01:44+08:00",
       "last_failure_at": "2026-11-21T23:47:30+08:00",
       "last_alert_at": "2026-11-21T23:47:44+08:00",
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-06T06:59:35+08:00",
+      "last_attempt_at": "2026-12-07T07:01:44+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": "2026-11-21T23:47:44+08:00",
@@ -1898,13 +1989,13 @@
     },
     "ithome": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T06:59:35+08:00",
+      "last_success_at": "2026-12-07T07:01:44+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-06T06:59:35+08:00",
+      "last_attempt_at": "2026-12-07T07:01:44+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1912,13 +2003,13 @@
     },
     "solidot": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T06:59:35+08:00",
+      "last_success_at": "2026-12-07T07:01:44+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-06T06:59:35+08:00",
+      "last_attempt_at": "2026-12-07T07:01:44+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1926,13 +2017,13 @@
     },
     "appinn": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T06:59:35+08:00",
+      "last_success_at": "2026-12-07T07:01:44+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-06T06:59:35+08:00",
+      "last_attempt_at": "2026-12-07T07:01:44+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1940,13 +2031,13 @@
     },
     "ruanyifeng": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-06T06:59:35+08:00",
+      "last_success_at": "2026-12-07T07:01:44+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-06T06:59:35+08:00",
+      "last_attempt_at": "2026-12-07T07:01:44+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -1954,8 +2045,8 @@
     }
   },
   "last_run": {
-    "at": "2026-12-06T06:59:35+08:00",
-    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/47579922953",
+    "at": "2026-12-07T07:01:44+08:00",
+    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/47713637102",
     "event": "schedule",
     "manual_dispatch": false,
     "push_mode": "on",
@@ -1974,8 +2065,8 @@
     "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/44921031669"
   },
   "last_notify": {
-    "at": "2026-12-06T06:59:54+08:00",
-    "count": 6,
+    "at": "2026-12-07T07:02:30+08:00",
+    "count": 7,
     "reason": "ok"
   }
 }

@@ -1,8 +1,44 @@
 {
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T06:59:35+08:00",
-  "count": 2,
+  "updated_at": "2026-12-07T07:01:44+08:00",
+  "count": 5,
   "items": [
+    {
+      "id": "c861d1fc5be2bb52",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "S2Arm – 在安卓手机上，原生运行 Switch 游戏",
+      "link": "https://www.appinn.com/s2arm/",
+      "summary": "S2Arm 是一款免费、开源的 Switch 游戏自动移植工具，它可以帮你把 Switch 里的游戏，重新编译为 iOS、安卓游戏。@Appinn 注意：S2Arm 本身是一个启动器，游戏需要自己从",
+      "author": "青小蛙",
+      "published": "2026-12-06T16:56:32+08:00",
+      "first_collected_at": "2026-12-07T07:01:44+08:00"
+    },
+    {
+      "id": "b1285a90b716a4ec",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能",
+      "link": "https://www.appinn.com/douyin-cli-47-to-9/",
+      "summary": "12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历",
+      "author": "青小蛙",
+      "published": "2026-12-06T16:01:07+08:00",
+      "first_collected_at": "2026-12-07T07:01:44+08:00"
+    },
+    {
+      "id": "95308c39e72d7fa6",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+      "link": "https://sspai.com/post/119330",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点",
+      "author": "Morax",
+      "published": "2026-12-06T15:16:26+08:00",
+      "first_collected_at": "2026-12-07T07:01:44+08:00"
+    },
     {
       "id": "360a0eff725457ef",
       "source_id": "ithome",
