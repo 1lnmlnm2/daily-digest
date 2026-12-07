@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T07:21:18+08:00",
+  "count": 3,
+  "items": [
+    {
+      "id": "cdd738e97b3d6798",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "苹果正调查新款 MacBook Pro 屏幕引发的用户眼疲劳、头痛问题",
+      "link": "https://www.ithome.com/1/038/315.htm",
+      "summary": "IT之家 12 月 8 日消息，上个月IT之家曾报道，部分搭载 PROLED XDR 显示屏的新款 MacBook Pro 用户反映， 使用电脑时会出现眼疲劳、头痛或是头晕的症状 。苹果方面目前正在调查这个问题。     MacRumors 论坛里有几位用户提到，他们接到了苹果技术支持专员的电话，对方想要进一步了解该问…",
+      "author": "",
+      "published": "2026-12-08T06:59:22+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
+    {
+      "id": "675f3a77d52689b3",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "持续监听引发隐私顾虑，新罕布什尔州审查苹果 Apple Watch 新 AI 功能",
+      "link": "https://www.ithome.com/1/038/314.htm",
+      "summary": "IT之家 12 月 8 日消息，据 404 Media 报道，美国至少有一个州的总检察长正在审查 Apple Watch 的全新人工智能功能。这项功能可以持续监听周边声音，生成文字记录或是 AI 摘要，有可能违反各州关于录音告知与知情同意的法规。还有专家已经直接向州议员指出其中存在的风险。     IT之家注意到，Ap…",
+      "author": "",
+      "published": "2026-12-08T06:49:57+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
+    {
+      "id": "2f3ed9ddbae1abcc",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "日本考虑上调高度专门职在留资格的年收入要求",
+      "link": "https://www.solidot.org/story?sid=86105",
+      "summary": "日本考虑提高面向拥有专业知识和技能的外国人发放的“高度专门职”在留资格的门槛。“高度专门职”分为学术、技术、经营三类。各自又有“1 号”、以及“1 号”资格持有者在日本居留一定时期后转为无居留期限的“2 号”。目前学术类没有年收入要求，技术类和经营类的 1 号和 2 号均要求最低年收入达到 300 万日元。入管厅正在讨…",
+      "author": "",
+      "published": "2026-12-08T00:01:08+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    }
+  ]
+}

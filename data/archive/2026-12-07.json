@@ -1,8 +1,80 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T07:01:44+08:00",
-  "count": 4,
+  "updated_at": "2026-12-08T07:21:18+08:00",
+  "count": 10,
   "items": [
+    {
+      "id": "ca4a3dc4ac25dbdd",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "巨细胞病毒感染后会终生留在大脑",
+      "link": "https://www.solidot.org/story?sid=86104",
+      "summary": "一旦感染巨细胞病毒，它会终生留在大脑且产生影响。根据发表在《Nature Neuroscience》期刊上的一项针对小鼠的研究，即使巨细胞病毒处于休眠状态且未表现出任何外在症状，其存在也可能导致神经损伤。在美国， 50%-80% 的成年人都携带该病毒。在新生儿和弱免疫系统人群中，巨细胞病毒可能引发危险炎症。在最新针对的…",
+      "author": "",
+      "published": "2026-12-07T23:50:23+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
+    {
+      "id": "edde5182883b5bd7",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "TeamViewer 曝出 10 分漏洞，可远程执行代码，桌面版请更新到 15.84.7",
+      "link": "https://www.appinn.com/teamviewer-cve-2026-125690/",
+      "summary": "电脑上装了 TeamViewer 的同学，先看看版本。12 月 7 日，TeamViewer 公布了一条可导致远程代码执行的漏洞链，编号 CVE-2026-125690，CVSS 3.1 评分 10.",
+      "author": "青小蛙",
+      "published": "2026-12-07T21:50:29+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
+    {
+      "id": "e42c514b537a11a9",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派评 | 近期值得关注的 App",
+      "link": "https://sspai.com/post/120157",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+      "author": "少数派编辑部",
+      "published": "2026-12-07T18:13:44+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
+    {
+      "id": "3f7a01365a00d819",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "又一款 Arc 替代品：双引擎、免费、自带 MCP 的 Dew 浏览器",
+      "link": "https://www.appinn.com/dew-browser/",
+      "summary": "2026 年 12 月 22 日，Arc 浏览器将正式关闭。 这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。 感谢 @yfzhe 的推荐。 Dew 浏览器 由前 S",
+      "author": "青小蛙",
+      "published": "2026-12-07T17:23:29+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
+    {
+      "id": "f9242e98ee5bea36",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "工作多年后，还有必要再读一个硕士吗？",
+      "link": "https://sspai.com/post/120120",
+      "summary": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。",
+      "author": "gh445",
+      "published": "2026-12-07T15:00:15+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
+    {
+      "id": "a8b7dcfcc4fac087",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "LaunchOS：原生的启动台，给念旧的你",
+      "link": "https://sspai.com/post/103701",
+      "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。",
+      "author": "章萧醇",
+      "published": "2026-12-07T10:32:45+08:00",
+      "first_collected_at": "2026-12-08T07:21:18+08:00"
+    },
     {
       "id": "128d0c8cc870a037",
       "source_id": "ithome",
