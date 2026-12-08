@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T07:17:48+08:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "12b06205645d8be3",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "新思科技 2026 财年全年归母净利润 7.9 亿美元，同比下降 40.88%",
+      "link": "https://www.ithome.com/1/038/953.htm",
+      "summary": "IT之家 12 月 9 日消息，新思科技今日发布 2026 财年（2025 年 11 月 1 日～2026 年 10 月 31 日）全年及第四财季（2026 年 8 月 1 日～2026 年 10 月 31 日）报告：   2026 财年全年    营业总收入 ：97.74 亿美元 （IT之家注：现汇率约合 652.8…",
+      "author": "",
+      "published": "2026-12-09T06:48:43+08:00",
+      "first_collected_at": "2026-12-09T07:17:48+08:00"
+    },
+    {
+      "id": "793eac5b5dc2e867",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "Anthropic 收紧安全策略，禁止用户利用 Claude 研究通用加密标准的漏洞",
+      "link": "https://www.ithome.com/1/038/955.htm",
+      "summary": "IT之家 12 月 9 日消息，随着外界对 AI 可能被武器化的担忧不断加剧，Anthropic 已决定禁止用户使用 Claude 来研究广泛使用的加密标准中的漏洞。     该公司当地时间周二表示，新的安全护栏已在 Mythos 5.2、Opus 5.5 和 Fable 5.2 模型中生效，并将适用于所有用户。这一禁…",
+      "author": "",
+      "published": "2026-12-09T06:47:21+08:00",
+      "first_collected_at": "2026-12-09T07:17:48+08:00"
+    }
+  ]
+}
