@@ -1,8 +1,80 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T07:26:12+08:00",
-  "count": 2,
+  "updated_at": "2026-12-11T07:38:54+08:00",
+  "count": 8,
   "items": [
+    {
+      "id": "efcd0a5cbd161ffe",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "很多现代犬源于千年前",
+      "link": "https://www.solidot.org/story?sid=86137",
+      "summary": "根据发表在《自然》期刊上的一项研究，惠比特犬、腊肠犬等现代欧洲犬的遗传谱系出现在约 1000 年前。这一结论来自对古代犬类基因组的分析，表明一些现代犬种的基础犬种比其正式培育还要早几百年。研究人员对来自西班牙、德国、匈牙利的 51 只古代犬的基因组进行测序，这些犬的年代距今约 5800 年至 127年。他们将这些基因组…",
+      "author": "",
+      "published": "2026-12-10T23:51:59+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
+    {
+      "id": "0a89616cf62f3427",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "中国城市制霸：点亮你去过的中国城市",
+      "link": "https://www.appinn.com/china-ex-city/",
+      "summary": "还记得中国制霸么？ 这是一个开源的在线小游戏，你可以在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，然后生成一张图片。 风格是这样的： 前几天，开发者 @IdealistYu 同学在发现频道推",
+      "author": "青小蛙",
+      "published": "2026-12-10T19:59:35+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
+    {
+      "id": "ce2a68b8f97add16",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "Reims vGPU：让普通 PC 运行 macOS 虚拟机，支持显卡加速",
+      "link": "https://www.appinn.com/reims-vgpu/",
+      "summary": "在普通电脑上，也能体验使用显卡加速的流畅 macOS 系统了。 Reims vGPU 是一款开源工具，可以在 Windows、Linux 以及搭载 M 系列芯片的苹果电脑上运行 macOS 虚拟机，并",
+      "author": "青小蛙",
+      "published": "2026-12-10T17:30:35+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
+    {
+      "id": "b0a4d0d036bb01bd",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+      "link": "https://sspai.com/post/117393",
+      "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。",
+      "author": "Leshao",
+      "published": "2026-12-10T14:10:09+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
+    {
+      "id": "7797a9fd5d787539",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+      "link": "https://sspai.com/post/93614",
+      "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。",
+      "author": "烟酸Niacin",
+      "published": "2026-12-10T11:32:51+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
+    {
+      "id": "4a7b565648a3a30e",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+      "link": "https://sspai.com/post/120288",
+      "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。",
+      "author": "少数派编辑部",
+      "published": "2026-12-10T08:15:46+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
     {
       "id": "744498e5a90339cc",
       "source_id": "ithome",

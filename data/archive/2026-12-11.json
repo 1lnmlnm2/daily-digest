@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T07:38:54+08:00",
+  "count": 3,
+  "items": [
+    {
+      "id": "6ea0a6f5af1e8a63",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "“读心术”照进现实：Meta 发布新 AI，扫一下大脑就能还原画面和声音",
+      "link": "https://www.ithome.com/1/040/212.htm",
+      "summary": "IT之家 12 月 11 日消息，让-雷米 · 金（Jean-Rémi King）昨日（12 月 10 日）在 X 平台发布推文，宣布 Meta 推出大脑感知解码器， 仅凭功能性磁共振成像数据，就能重建人观看视频时看到的画面、听到的声音及对话内容。     IT之家查询公开资料，Jean-Rémi King 是一位横跨…",
+      "author": "",
+      "published": "2026-12-11T07:20:45+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
+    {
+      "id": "7e10bbc0ac60ab5d",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "OpenAI 砸重金扩充 IPO 筹备团队，有关岗位最高可获 32.5 万美元基本薪酬",
+      "link": "https://www.ithome.com/1/040/211.htm",
+      "summary": "IT之家 12 月 11 日消息，据《商业内幕》今天（11 日）凌晨报道，OpenAI 开始扩充 IPO 筹备团队，为预计明年启动的上市计划铺路。  当地时间 9 日，OpenAI 在招聘页面发布了两个投资者关系岗位，分别负责个人投资者关系，以及机构投资者和华尔街其他人士的沟通工作。  新招聘人员上岗后将 立即投入高压…",
+      "author": "",
+      "published": "2026-12-11T07:14:59+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    },
+    {
+      "id": "5534fd13230ff4ce",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "蜘蛛纸牌从免费应用变成订阅应用",
+      "link": "https://www.solidot.org/story?sid=86138",
+      "summary": "Windowslatest 的一篇文章回顾了 Windows 操作系统曾经预装的休闲游戏蜘蛛纸牌过去三十多年的变迁。蜘蛛纸牌最早是捆绑在 Windows 3.0 中于 1990 年发布的 ，一直到 Windows 7 时代纸牌游戏一直免费且预装在操作系统中。但 Windows 8 微软决定不再预装游戏，而是通过其应用商…",
+      "author": "",
+      "published": "2026-12-11T00:40:51+08:00",
+      "first_collected_at": "2026-12-11T07:38:54+08:00"
+    }
+  ]
+}
