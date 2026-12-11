@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T07:26:04+08:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "5fca289a7d8d1e1f",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "谷歌 Android Auto Beta 版获推全新界面：引入 Material 3 Expressive 设计语言、支持浅色主题",
+      "link": "https://www.ithome.com/1/040/788.htm",
+      "summary": "IT之家 12 月 12 日消息，据外媒 AndroidCentral 报道，谷歌现已开始向 Android Auto Beta 测试用户推送全新界面，相应界面将于 2027 年晚些时候向所有用户开放。  据介绍，主要引入了谷歌 Material 3 Expressive 设计语言，采用全新字体、更加圆润的界面元素和更…",
+      "author": "",
+      "published": "2026-12-12T06:53:59+08:00",
+      "first_collected_at": "2026-12-12T07:26:04+08:00"
+    },
+    {
+      "id": "19b6e1b2326b3363",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解",
+      "link": "https://www.ithome.com/1/040/785.htm",
+      "summary": "IT之家 12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra， 官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。        GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business…",
+      "author": "",
+      "published": "2026-12-12T06:48:04+08:00",
+      "first_collected_at": "2026-12-12T07:26:04+08:00"
+    }
+  ]
+}
