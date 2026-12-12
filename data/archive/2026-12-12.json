@@ -1,8 +1,56 @@
 {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12T07:26:04+08:00",
-  "count": 2,
+  "updated_at": "2026-12-13T07:17:02+08:00",
+  "count": 6,
   "items": [
+    {
+      "id": "11c99fd21bf11672",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "Portable Markdown：一种新的开放文档格式，让 Markdown 拥有 PDF 的排版能力、Word 的编辑能力",
+      "link": "https://www.appinn.com/portable-markdown/",
+      "summary": "Portable Markdown（简称 PMD）是一种新的开放文档格式，它试图将 Markdown 的简单易读、PDF 的精确排版，以及 Word 文档的可编辑性融为一体。@Appinn 这是一个",
+      "author": "青小蛙",
+      "published": "2026-12-12T22:28:26+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    },
+    {
+      "id": "14f615e37549aa93",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "腾讯云双 12 秒杀：.xyz 域名免费，轻量应用服务器 58 元/年起",
+      "link": "https://www.appinn.com/tencent-cloud-261212/",
+      "summary": "腾讯云开启了 12.12 秒杀狂欢活动，价格给力，.xyz 域名免费、轻量应用服务器 58 元/年起。部分产品需要蹲点抢购，大多数可以直接购买。 活动地址 腾讯云 12.12 秒杀狂欢 应该有返利，链",
+      "author": "青小蛙",
+      "published": "2026-12-12T16:54:27+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    },
+    {
+      "id": "667f7afee9c601a0",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "如何看待可穿戴设备给出的健康建议？",
+      "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩本文为会员文章，出自 《单篇文章》 ，订阅后可。",
+      "author": "鸿苓",
+      "published": "2026-12-12T15:53:54+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    },
+    {
+      "id": "52618fb1472254ec",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "link": "https://sspai.com/post/120297",
+      "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+      "author": "潦草学者",
+      "published": "2026-12-12T14:40:34+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    },
     {
       "id": "5fca289a7d8d1e1f",
       "source_id": "ithome",

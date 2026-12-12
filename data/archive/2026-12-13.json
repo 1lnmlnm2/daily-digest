@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T07:17:02+08:00",
+  "count": 4,
+  "items": [
+    {
+      "id": "9249ed0d5f81174c",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "继首站泰国后：小米米家空调「数字抽真空」服务官宣在马来西亚上线",
+      "link": "https://www.ithome.com/1/041/064.htm",
+      "summary": "IT之家 12 月 13 日消息，小米集团大家电部总经理单联瑜昨日宣布， 米家空调数字抽真空服务在马来西亚正式上线 。     单联瑜表示，2026 年， 米家空调在马来西亚的销量同比增长 314% 。小米正在加快脚步，把这项服务覆盖到更多海外市场，后续进展自己也会持续跟大家同步。     据小米官方介绍，科学抽真空可…",
+      "author": "",
+      "published": "2026-12-13T07:10:28+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    },
+    {
+      "id": "9ec010c7b0efaf5a",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "OpenAI 称用内部模型解决了多个数学难题，含广义黎曼猜想新证明",
+      "link": "https://www.ithome.com/1/041/063.htm",
+      "summary": "IT之家 12 月 13 日消息，当地时间周六，OpenAI 公布了对十多个长期悬而未决的数学问题的解决方案，进一步扩充了这家 AI 巨头宣称已攻克的重大数学谜题名单。     OpenAI 表示，其模型在本次发布中解决的问题包括广义黎曼猜想（extended Riemann Hypothesis）和数论方程。尽管 A…",
+      "author": "",
+      "published": "2026-12-13T07:08:05+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    },
+    {
+      "id": "8214c27053293c9e",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "德州拟建数据中心项目大部分未找到客户",
+      "link": "https://www.solidot.org/story?sid=86153",
+      "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申…",
+      "author": "",
+      "published": "2026-12-13T00:55:09+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    },
+    {
+      "id": "4c946be5d0a543b0",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "OpenWrt 项目缩短稳定版本的支持时间",
+      "link": "https://www.solidot.org/story?sid=86152",
+      "summary": "OpenWrt 项目以人手资源有限宣布缩短稳定版本的支持时间。如果有企业依赖于 OpenWrt 的旧版本，不妨投入资金资助 LTS 版本。以前 OpenWrt 项目稳定版本释出之后会提供一年支持，在新稳定版本发布之后还会继续支持旧版本 6 个月时间。新的政策取消了继续支持 6 个月。OpenWrt 项目将只支持当前的稳…",
+      "author": "",
+      "published": "2026-12-13T00:37:25+08:00",
+      "first_collected_at": "2026-12-13T07:17:02+08:00"
+    }
+  ]
+}
