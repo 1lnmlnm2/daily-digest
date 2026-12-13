@@ -6,7 +6,7 @@
     "established_at": "2026-11-22T12:59:21+08:00",
     "suppressed_count": 26
   },
-  "updated_at": "2026-12-13T07:17:18+08:00",
+  "updated_at": "2026-12-14T07:18:40+08:00",
   "items": {
     "ddc942c524c1112b": {
       "source_id": "sspai",
@@ -2564,7 +2564,7 @@
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
       "published": "2026-12-11T07:55:00+08:00",
       "first_seen": "2026-12-12T07:26:04+08:00",
-      "last_seen": "2026-12-13T07:17:02+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
       "status": "notified",
       "notified_at": "2026-12-12T07:26:22+08:00",
       "suppressed_reason": null
@@ -2577,7 +2577,7 @@
       "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
       "published": "2026-12-12T15:53:54+08:00",
       "first_seen": "2026-12-13T07:17:02+08:00",
-      "last_seen": "2026-12-13T07:17:02+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
       "status": "notified",
       "notified_at": "2026-12-13T07:17:18+08:00",
       "suppressed_reason": null
@@ -2590,7 +2590,7 @@
       "link": "https://sspai.com/post/120297",
       "published": "2026-12-12T14:40:34+08:00",
       "first_seen": "2026-12-13T07:17:02+08:00",
-      "last_seen": "2026-12-13T07:17:02+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
       "status": "notified",
       "notified_at": "2026-12-13T07:17:18+08:00",
       "suppressed_reason": null
@@ -2672,18 +2672,109 @@
       "status": "notified",
       "notified_at": "2026-12-13T07:17:18+08:00",
       "suppressed_reason": null
+    },
+    "849db0cb5fb25649": {
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "link": "https://sspai.com/post/118271",
+      "published": "2026-12-13T10:48:46+08:00",
+      "first_seen": "2026-12-14T07:18:24+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-14T07:18:40+08:00",
+      "suppressed_reason": null
+    },
+    "221085f03317ac39": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "《GTA 6》发售后，《荒野大镖客 2》《GTA 4》等在线玩家数创新高",
+      "link": "https://www.ithome.com/1/041/265.htm",
+      "published": "2026-12-14T06:47:54+08:00",
+      "first_seen": "2026-12-14T07:18:24+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-14T07:18:40+08:00",
+      "suppressed_reason": null
+    },
+    "022bb150955e6287": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "《逃离塔科夫》游戏服务器维护时间临时“无限期延长”，官方承诺发放补偿",
+      "link": "https://www.ithome.com/1/041/264.htm",
+      "published": "2026-12-14T06:39:48+08:00",
+      "first_seen": "2026-12-14T07:18:24+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-14T07:18:40+08:00",
+      "suppressed_reason": null
+    },
+    "fdad3830eed4ef3b": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "当遇到无法解决的问题时狗比猫更早寻求人类的帮助",
+      "link": "https://www.solidot.org/story?sid=86156",
+      "published": "2026-12-14T00:41:46+08:00",
+      "first_seen": "2026-12-14T07:18:24+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-14T07:18:40+08:00",
+      "suppressed_reason": null
+    },
+    "6e7a851b60c9c024": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "家里的生态系统",
+      "link": "https://www.solidot.org/story?sid=86155",
+      "published": "2026-12-13T23:29:49+08:00",
+      "first_seen": "2026-12-14T07:18:24+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-14T07:18:40+08:00",
+      "suppressed_reason": null
+    },
+    "3ab498144f8490b4": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能",
+      "link": "https://www.appinn.com/pwa-cross-site-install/",
+      "published": "2026-12-13T21:17:29+08:00",
+      "first_seen": "2026-12-14T07:18:24+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-14T07:18:40+08:00",
+      "suppressed_reason": null
+    },
+    "17fcb2e5c2dc7534": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩",
+      "link": "https://www.appinn.com/pal98-hd/",
+      "published": "2026-12-13T17:06:00+08:00",
+      "first_seen": "2026-12-14T07:18:24+08:00",
+      "last_seen": "2026-12-14T07:18:24+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-14T07:18:40+08:00",
+      "suppressed_reason": null
     }
   },
   "sources": {
     "sspai": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-13T07:17:02+08:00",
+      "last_success_at": "2026-12-14T07:18:24+08:00",
       "last_failure_at": "2026-11-21T23:47:30+08:00",
       "last_alert_at": "2026-11-21T23:47:44+08:00",
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-13T07:17:02+08:00",
+      "last_attempt_at": "2026-12-14T07:18:24+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": "2026-11-21T23:47:44+08:00",
@@ -2691,13 +2782,13 @@
     },
     "ithome": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-13T07:17:02+08:00",
+      "last_success_at": "2026-12-14T07:18:24+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-13T07:17:02+08:00",
+      "last_attempt_at": "2026-12-14T07:18:24+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -2705,13 +2796,13 @@
     },
     "solidot": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-13T07:17:02+08:00",
+      "last_success_at": "2026-12-14T07:18:24+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-13T07:17:02+08:00",
+      "last_attempt_at": "2026-12-14T07:18:24+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -2719,13 +2810,13 @@
     },
     "appinn": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-13T07:17:02+08:00",
+      "last_success_at": "2026-12-14T07:18:24+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-13T07:17:02+08:00",
+      "last_attempt_at": "2026-12-14T07:18:24+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -2733,13 +2824,13 @@
     },
     "ruanyifeng": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-13T07:17:02+08:00",
+      "last_success_at": "2026-12-14T07:18:24+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-13T07:17:02+08:00",
+      "last_attempt_at": "2026-12-14T07:18:24+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -2747,8 +2838,8 @@
     }
   },
   "last_run": {
-    "at": "2026-12-13T07:17:02+08:00",
-    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/49039196772",
+    "at": "2026-12-14T07:18:24+08:00",
+    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/49177862044",
     "event": "schedule",
     "manual_dispatch": false,
     "push_mode": "on",
@@ -2767,8 +2858,8 @@
     "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/44921031669"
   },
   "last_notify": {
-    "at": "2026-12-13T07:17:18+08:00",
-    "count": 8,
+    "at": "2026-12-14T07:18:40+08:00",
+    "count": 7,
     "reason": "ok"
   }
 }
