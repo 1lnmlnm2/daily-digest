@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T07:35:09+08:00",
+  "count": 4,
+  "items": [
+    {
+      "id": "363ae1a9aa3f7d3e",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "OpenAI 提议设立联邦 AI 监管机构，呼吁 AI 发展不能超过人类掌控能力",
+      "link": "https://www.ithome.com/1/042/531.htm",
+      "summary": "IT之家 12 月 16 日消息，据美联社报道，当地时间 15 日，OpenAI CEO 萨姆 · 奥尔特曼和总裁格雷格 · 布罗克曼将赴华盛顿，阐述在美国成立新的政府机构、协助监管 AI 技术的构想。  OpenAI 政策沟通负责人莉兹 · 布尔乔亚披露，两人提议 设立一个联邦机构 ，在与新设立的同类国际机构开展合作…",
+      "author": "",
+      "published": "2026-12-16T07:12:42+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
+    {
+      "id": "8ea9ac5536e688e4",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "谷歌发布 Gemini Decision 2 前沿决策模型：时延更低，定价不变",
+      "link": "https://www.ithome.com/1/042/530.htm",
+      "summary": "IT之家 12 月 16 日消息，谷歌 DeepMind 于当地时间 12 月 15 日发布了 Gemini Decision 2，这是其前沿决策模型的最新升级版本。目前，该模型已通过 Google AI Studio 中的 Gemini Decisions API 提供，并在“Gemini for business”…",
+      "author": "",
+      "published": "2026-12-16T07:10:30+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
+    {
+      "id": "f94520ed2582073d",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "死亡星系周围仍然有大量气体",
+      "link": "https://www.solidot.org/story?sid=86177",
+      "summary": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA…",
+      "author": "",
+      "published": "2026-12-16T00:50:22+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
+    {
+      "id": "330ca39bb91ebf5f",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "超强厄尔尼诺对中国 2027 年的气候意味着什么",
+      "link": "https://www.solidot.org/story?sid=86176",
+      "summary": "正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次…",
+      "author": "",
+      "published": "2026-12-16T00:45:14+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    }
+  ]
+}

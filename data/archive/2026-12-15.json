@@ -1,8 +1,68 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T07:38:21+08:00",
-  "count": 2,
+  "updated_at": "2026-12-16T07:35:09+08:00",
+  "count": 7,
   "items": [
+    {
+      "id": "0d77253bffc8e6d7",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+      "link": "https://sspai.com/post/120727",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递",
+      "author": "Matrix机器人",
+      "published": "2026-12-15T17:03:00+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
+    {
+      "id": "dd2bc4f75b3beb11",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "link": "https://sspai.com/post/120587",
+      "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A",
+      "author": "Vanilla",
+      "published": "2026-12-15T15:37:45+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
+    {
+      "id": "670d0f09314c1327",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "《王国之泪》PC 原生移植版 TotK PC Recomp v0.5.3 发布：性能提升 9%～21%，9 年前的 GTX 1050 Ti 也能跑到 60 FPS",
+      "link": "https://www.appinn.com/totk-pc-recomp-0-5-3/",
+      "summary": "《塞尔达传说：王国之泪》PC 原生重编译项目 TotK PC Recomp 今天发布了 v0.5.3 版本，进一步降低了游戏的硬件要求。在开发者使用一台搭载 i7-9750H 处理器、GTX 1050",
+      "author": "青小蛙",
+      "published": "2026-12-15T15:15:42+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
+    {
+      "id": "a028c24ab607fc72",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "Strata 0.2.31 发布：新增 7 款量化模型，优化模型加载与下载",
+      "link": "https://www.appinn.com/strata-0-2-31/",
+      "summary": "本地大模型运行工具 Strata 发布了 0.2.31 版本，主要完善了上一版本引入的 Qwen4-35B-A3B v3 模型支持，新增 7 款量化模型，并修复了不少影响使用体验的问题。 此次更新也让",
+      "author": "青小蛙",
+      "published": "2026-12-15T15:01:11+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
+    {
+      "id": "eb10898b3623f6c8",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "这个跨年夜，来贵阳和科技一起过节",
+      "link": "https://sspai.com/post/120730",
+      "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到",
+      "author": "听歌的水獭",
+      "published": "2026-12-15T11:57:18+08:00",
+      "first_collected_at": "2026-12-16T07:35:09+08:00"
+    },
     {
       "id": "4989c067cb98d5fb",
       "source_id": "ithome",
