@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T06:50:03+08:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "8b7be25d3f33bb0e",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "《Squadron 42》将于 6 月 30 日发售",
+      "link": "https://www.solidot.org/story?sid=86188",
+      "summary": "《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际公民》由《银河飞将》创始人 Chris Roberts 领导开发，试图复兴太空模…",
+      "author": "",
+      "published": "2026-12-17T01:12:26+08:00",
+      "first_collected_at": "2026-12-17T06:50:03+08:00"
+    },
+    {
+      "id": "16bc12d642276672",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+      "link": "https://www.ithome.com/1/043/183.htm",
+      "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型  Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。      模型定价：     输…",
+      "author": "",
+      "published": "2026-12-17T00:16:02+08:00",
+      "first_collected_at": "2026-12-17T06:50:03+08:00"
+    }
+  ]
+}
