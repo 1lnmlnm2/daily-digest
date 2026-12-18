@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T06:49:29+08:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "90a29cfa0ab81897",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+      "link": "https://www.ithome.com/1/044/345.htm",
+      "summary": "IT之家 12 月 19 日消息，谷歌推出  Gemini Helium  模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。     该模型定价与上下文配置如下：    输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币）     输出：每百万…",
+      "author": "",
+      "published": "2026-12-19T00:46:18+08:00",
+      "first_collected_at": "2026-12-19T06:49:29+08:00"
+    },
+    {
+      "id": "d45596140eb49a5b",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
+      "link": "https://www.ithome.com/1/044/344.htm",
+      "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。  领取链接： 《速速上菜！》      IT之家附《速速上菜！》游戏简介：   快拉上你的“最佳损友”来《速速上菜》开餐厅啦！  速速上菜！将混乱厨房和餐厅管理的元素与战略规划和发展相结合，使玩家得以烹…",
+      "author": "",
+      "published": "2026-12-19T00:05:11+08:00",
+      "first_collected_at": "2026-12-19T06:49:29+08:00"
+    }
+  ]
+}
