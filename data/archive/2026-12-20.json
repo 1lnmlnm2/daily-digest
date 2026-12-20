@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T09:03:28+08:00",
+  "count": 4,
+  "items": [
+    {
+      "id": "6f5612f7a7379108",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+      "link": "https://www.ithome.com/1/044/660.htm",
+      "summary": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。  数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍。不…",
+      "author": "",
+      "published": "2026-12-20T08:33:24+08:00",
+      "first_collected_at": "2026-12-20T09:03:28+08:00"
+    },
+    {
+      "id": "34ad1547f399bb77",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
+      "link": "https://www.ithome.com/1/044/659.htm",
+      "summary": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。     据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 135…",
+      "author": "",
+      "published": "2026-12-20T08:32:51+08:00",
+      "first_collected_at": "2026-12-20T09:03:28+08:00"
+    },
+    {
+      "id": "4665b43e48fba58f",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "中国开始允许大学师生合规访问 Google 等网站",
+      "link": "https://www.solidot.org/story?sid=86213",
+      "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理…",
+      "author": "",
+      "published": "2026-12-20T01:09:46+08:00",
+      "first_collected_at": "2026-12-20T09:03:28+08:00"
+    },
+    {
+      "id": "b329ab93c813ecce",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+      "link": "https://www.solidot.org/story?sid=86212",
+      "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始…",
+      "author": "",
+      "published": "2026-12-20T01:02:42+08:00",
+      "first_collected_at": "2026-12-20T09:03:28+08:00"
+    }
+  ]
+}
