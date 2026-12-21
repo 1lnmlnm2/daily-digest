@@ -1,8 +1,44 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T09:03:28+08:00",
-  "count": 4,
+  "updated_at": "2026-12-21T09:18:13+08:00",
+  "count": 7,
   "items": [
+    {
+      "id": "17fe2d2b8d726007",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "越来越多的欧美男性终身未婚",
+      "link": "https://www.solidot.org/story?sid=86216",
+      "summary": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距…",
+      "author": "",
+      "published": "2026-12-20T23:47:31+08:00",
+      "first_collected_at": "2026-12-21T09:18:13+08:00"
+    },
+    {
+      "id": "9fd640cd35ced96f",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "伊朗以暴力和裸露为由禁售 GTA 6",
+      "link": "https://www.solidot.org/story?sid=86215",
+      "summary": "伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。伊拉克也于 12 月 9 日禁售了 GTA 6，理由是含有有悖公共道德的内容。约旦也计划以保护儿童的名义禁售 GTA 6。这不是伊朗第一次禁止游戏。 2011 年伊朗禁售了《战地 3》…",
+      "author": "",
+      "published": "2026-12-20T21:55:28+08:00",
+      "first_collected_at": "2026-12-21T09:18:13+08:00"
+    },
+    {
+      "id": "370b6bd646c1f48a",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "多所高校开始允许访问 Google、Gmail、维基百科、YouTube",
+      "link": "https://www.appinn.com/cn-universities-allow-google-wikipedia-youtube/",
+      "summary": "从2026年5、6月份起，陆续有高校发布《关于开通国际学术资源访问专用通道的通知》： 以上两张图是 AI 整理，青小蛙逐一访问了一下，基本属于通稿，区别不大。 具体为： 师生在校园网（教育网）环境下完",
+      "author": "青小蛙",
+      "published": "2026-12-20T18:23:06+08:00",
+      "first_collected_at": "2026-12-21T09:18:13+08:00"
+    },
     {
       "id": "6f5612f7a7379108",
       "source_id": "ithome",

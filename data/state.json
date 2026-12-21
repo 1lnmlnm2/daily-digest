@@ -6,7 +6,7 @@
     "established_at": "2026-11-22T12:59:21+08:00",
     "suppressed_count": 26
   },
-  "updated_at": "2026-12-20T09:03:43+08:00",
+  "updated_at": "2026-12-21T09:18:30+08:00",
   "items": {
     "ddc942c524c1112b": {
       "source_id": "sspai",
@@ -3357,7 +3357,7 @@
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
       "published": "2026-12-18T08:12:18+08:00",
       "first_seen": "2026-12-19T06:49:29+08:00",
-      "last_seen": "2026-12-20T09:03:28+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
       "status": "notified",
       "notified_at": "2026-12-19T06:49:46+08:00",
       "suppressed_reason": null
@@ -3370,7 +3370,7 @@
       "link": "https://sspai.com/post/121048",
       "published": "2026-12-19T21:00:00+08:00",
       "first_seen": "2026-12-20T09:03:28+08:00",
-      "last_seen": "2026-12-20T09:03:28+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
       "status": "notified",
       "notified_at": "2026-12-20T09:03:43+08:00",
       "suppressed_reason": null
@@ -3383,7 +3383,7 @@
       "link": "https://sspai.com/prime/story/zhuanglesha-261219",
       "published": "2026-12-19T15:59:23+08:00",
       "first_seen": "2026-12-20T09:03:28+08:00",
-      "last_seen": "2026-12-20T09:03:28+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
       "status": "notified",
       "notified_at": "2026-12-20T09:03:43+08:00",
       "suppressed_reason": null
@@ -3465,18 +3465,109 @@
       "status": "notified",
       "notified_at": "2026-12-20T09:03:43+08:00",
       "suppressed_reason": null
+    },
+    "0d97e867c9e17f9c": {
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "link": "https://sspai.com/post/121121",
+      "published": "2026-12-21T07:11:40+08:00",
+      "first_seen": "2026-12-21T09:18:13+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-21T09:18:30+08:00",
+      "suppressed_reason": null
+    },
+    "94dfd08aa538feea": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "网友许愿 OSTA 小直屏手机：华为星芒刘赫直言“努力规划了好几次了，真的叫好不叫座”",
+      "link": "https://www.ithome.com/1/044/873.htm",
+      "published": "2026-12-21T08:54:36+08:00",
+      "first_seen": "2026-12-21T09:18:13+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-21T09:18:30+08:00",
+      "suppressed_reason": null
+    },
+    "9c0b89e1edc5c42a": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "Radxa 推出 X5 单板计算机：N150 + RP2350，标准信用卡级尺寸",
+      "link": "https://www.ithome.com/1/044/872.htm",
+      "published": "2026-12-21T08:52:09+08:00",
+      "first_seen": "2026-12-21T09:18:13+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-21T09:18:30+08:00",
+      "suppressed_reason": null
+    },
+    "17fe2d2b8d726007": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "越来越多的欧美男性终身未婚",
+      "link": "https://www.solidot.org/story?sid=86216",
+      "published": "2026-12-20T23:47:31+08:00",
+      "first_seen": "2026-12-21T09:18:13+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-21T09:18:30+08:00",
+      "suppressed_reason": null
+    },
+    "9fd640cd35ced96f": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "伊朗以暴力和裸露为由禁售 GTA 6",
+      "link": "https://www.solidot.org/story?sid=86215",
+      "published": "2026-12-20T21:55:28+08:00",
+      "first_seen": "2026-12-21T09:18:13+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-21T09:18:30+08:00",
+      "suppressed_reason": null
+    },
+    "57cdc8d9f7d991e7": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "发现频道：10款大家发现的好评软件[2026年第51期]",
+      "link": "https://www.appinn.com/faxian-top10-2651/",
+      "published": "2026-12-21T09:02:14+08:00",
+      "first_seen": "2026-12-21T09:18:13+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-21T09:18:30+08:00",
+      "suppressed_reason": null
+    },
+    "370b6bd646c1f48a": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "多所高校开始允许访问 Google、Gmail、维基百科、YouTube",
+      "link": "https://www.appinn.com/cn-universities-allow-google-wikipedia-youtube/",
+      "published": "2026-12-20T18:23:06+08:00",
+      "first_seen": "2026-12-21T09:18:13+08:00",
+      "last_seen": "2026-12-21T09:18:13+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-21T09:18:30+08:00",
+      "suppressed_reason": null
     }
   },
   "sources": {
     "sspai": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-20T09:03:28+08:00",
+      "last_success_at": "2026-12-21T09:18:13+08:00",
       "last_failure_at": "2026-11-21T23:47:30+08:00",
       "last_alert_at": "2026-11-21T23:47:44+08:00",
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-20T09:03:28+08:00",
+      "last_attempt_at": "2026-12-21T09:18:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": "2026-11-21T23:47:44+08:00",
@@ -3484,13 +3575,13 @@
     },
     "ithome": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-20T09:03:28+08:00",
+      "last_success_at": "2026-12-21T09:18:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-20T09:03:28+08:00",
+      "last_attempt_at": "2026-12-21T09:18:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -3498,13 +3589,13 @@
     },
     "solidot": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-20T09:03:28+08:00",
+      "last_success_at": "2026-12-21T09:18:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-20T09:03:28+08:00",
+      "last_attempt_at": "2026-12-21T09:18:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -3512,13 +3603,13 @@
     },
     "appinn": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-20T09:03:28+08:00",
+      "last_success_at": "2026-12-21T09:18:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-20T09:03:28+08:00",
+      "last_attempt_at": "2026-12-21T09:18:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -3526,13 +3617,13 @@
     },
     "ruanyifeng": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-20T09:03:28+08:00",
+      "last_success_at": "2026-12-21T09:18:13+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-20T09:03:28+08:00",
+      "last_attempt_at": "2026-12-21T09:18:13+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -3540,8 +3631,8 @@
     }
   },
   "last_run": {
-    "at": "2026-12-20T09:03:28+08:00",
-    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/50562682016",
+    "at": "2026-12-21T09:18:13+08:00",
+    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/50706549654",
     "event": "schedule",
     "manual_dispatch": false,
     "push_mode": "on",
@@ -3560,8 +3651,8 @@
     "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/44921031669"
   },
   "last_notify": {
-    "at": "2026-12-20T09:03:43+08:00",
-    "count": 8,
+    "at": "2026-12-21T09:18:30+08:00",
+    "count": 7,
     "reason": "ok"
   }
 }
