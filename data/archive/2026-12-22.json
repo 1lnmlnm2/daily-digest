@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T11:21:59+08:00",
+  "count": 5,
+  "items": [
+    {
+      "id": "7298b0c93b728008",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "谷歌 Antigravity 手机版正式发布，免费用户也能用",
+      "link": "https://www.appinn.com/antigravity-mobile-app/",
+      "summary": "北京时间 2026 年 12 月 22 日凌晨，谷歌正式发布了 AI 编程工具 Google Antigravity 的 Android、iOS 原生客户端，并且就在前一天，谷歌还向免费用户开放了云端",
+      "author": "青小蛙",
+      "published": "2026-12-22T11:06:03+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
+    {
+      "id": "c9a03cdee052d71e",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "LG Display 世界最大 97\" OLED 电视面板迎更新：2027 款亮度提升 140%",
+      "link": "https://www.ithome.com/1/045/528.htm",
+      "summary": "IT之家 12 月 22 日消息，LG Display 韩国当地时间今日宣布， 该企业将在明年初的 CES 上推出 2027 款 97\" OLED 电视面板 ，为这一独家的世界最大同类面板进行代际更新。  2027 款 LG Display 97\" OLED 电视面板的 亮度较以往产品提升 140% ， 色彩还原度也更…",
+      "author": "",
+      "published": "2026-12-22T10:59:17+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
+    {
+      "id": "1dc1649499b105e0",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "Bungie 暗示《命运 2》之后还有新作，明年将投入资源重振《命运》系列",
+      "link": "https://www.ithome.com/1/045/524.htm",
+      "summary": "IT之家 12 月 22 日消息，据 TweakTown 报道，Bungie 计划于 2027 年重振《命运 2》，首先将此前被封存的游戏内容重新上线，随后着手规划整个系列的未来。     IT之家注意到，Bungie 产品负责人约书亚 · 迪恩（Joshua Deane）当地时间 12 月 21 日在年终声明中简要介…",
+      "author": "",
+      "published": "2026-12-22T10:56:02+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
+    {
+      "id": "6527e952edb3a301",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "link": "https://sspai.com/post/121210",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？",
+      "author": "少数派编辑部",
+      "published": "2026-12-22T08:17:49+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
+    {
+      "id": "574f576ec9911cad",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "darktable 5.8.0 释出",
+      "link": "https://www.solidot.org/story?sid=86226",
+      "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；W…",
+      "author": "",
+      "published": "2026-12-22T00:27:57+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    }
+  ]
+}

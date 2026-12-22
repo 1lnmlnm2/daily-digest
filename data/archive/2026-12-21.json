@@ -1,8 +1,56 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T09:18:13+08:00",
-  "count": 4,
+  "updated_at": "2026-12-22T11:21:59+08:00",
+  "count": 8,
   "items": [
+    {
+      "id": "2b310dd2ba1ebf02",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "日本智能手机竞争法生效一年之后佣金下降",
+      "link": "https://www.solidot.org/story?sid=86225",
+      "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play…",
+      "author": "",
+      "published": "2026-12-21T23:15:40+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
+    {
+      "id": "d1b2fccfab6047f5",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领",
+      "link": "https://www.appinn.com/idyoma/",
+      "summary": "Idyoma 是一款语言交换应用。比如你想学英语，恰好有一位英国人想学中文，那么你们就可以互相当老师，聊聊天，顺便练习口语。 12 月 21 日至 22 日，原价 99.99 美元的终身高级会员限时免",
+      "author": "青小蛙",
+      "published": "2026-12-21T22:40:52+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
+    {
+      "id": "67e32188c942f75c",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派评 | 近期值得关注的 App",
+      "link": "https://sspai.com/post/121178",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+      "author": "少数派编辑部",
+      "published": "2026-12-21T17:29:33+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
+    {
+      "id": "a197e99ebf3b2715",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "link": "https://sspai.com/post/120733",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点",
+      "author": "manman",
+      "published": "2026-12-21T14:57:33+08:00",
+      "first_collected_at": "2026-12-22T11:21:59+08:00"
+    },
     {
       "id": "57cdc8d9f7d991e7",
       "source_id": "appinn",
