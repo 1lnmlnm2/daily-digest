@@ -1,8 +1,44 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T11:21:59+08:00",
-  "count": 5,
+  "updated_at": "2026-12-23T10:29:18+08:00",
+  "count": 8,
   "items": [
+    {
+      "id": "d196ecc8f7b21a95",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "安娜的档案关闭 6 天后，都发生了什么？",
+      "link": "https://www.appinn.com/annas-archive-six-days-later/",
+      "summary": "6天前（2026 年12月16日），全球知名的影子图书馆安娜的档案（Anna’s Archive）宣布停止运营。 团队失去了对服务器及数据的访问权限，大部分捐款也无法取出。 青小蛙制作了一",
+      "author": "青小蛙",
+      "published": "2026-12-22T17:11:57+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
+    {
+      "id": "7d3c4cd3b5e4a790",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "link": "https://sspai.com/post/121233",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递",
+      "author": "Matrix机器人",
+      "published": "2026-12-22T17:03:00+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
+    {
+      "id": "8a9e305f8084ec3d",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+      "link": "https://sspai.com/post/120416",
+      "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。",
+      "author": "Ventuss",
+      "published": "2026-12-22T14:31:23+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
     {
       "id": "7298b0c93b728008",
       "source_id": "appinn",

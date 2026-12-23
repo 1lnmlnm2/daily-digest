@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T10:29:18+08:00",
+  "count": 6,
+  "items": [
+    {
+      "id": "8d8604a5c4cf8f88",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "潜伏 13 年：开源路由器系统 OpenWrt 曝出 9.8 分严重漏洞，无需密码即可控制路由器，请尽快升级",
+      "link": "https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/",
+      "summary": "OpenWrt 25.12.7 修复了一个代码可追溯至 2013 年的 9.8 分严重安全漏洞。能够访问受影响 Web 管理服务的攻击者无需登录即可获得 root 权限，建议尽快升级。",
+      "author": "青小蛙",
+      "published": "2026-12-23T10:24:46+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
+    {
+      "id": "eefd1b6cb0a4b9b3",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "中国数学家王虹再获国际大奖：解决三维挂谷猜想，获 2027 年露丝 · 利特尔 · 萨特奖",
+      "link": "https://www.ithome.com/1/046/076.htm",
+      "summary": "IT之家 12 月 23 日消息，美国数学学会官网 12 月 21 日发文， 宣布将 2027 年露丝 · 利特尔 · 萨特奖（2027 Ruth Lyttle Satter Prize）授予中国数学家王虹 ，以表彰她在调和分析与几何测度理论方面的深远贡献，她与约书亚 · 扎尔（Joshua Zahl）共同解决了三维空…",
+      "author": "",
+      "published": "2026-12-23T10:09:14+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
+    {
+      "id": "28c2fe44b2cf7d60",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "超频三推出 RP200 显卡供电预警盒，支持六路独立电流监测",
+      "link": "https://www.ithome.com/1/046/075.htm",
+      "summary": "IT之家 12 月 23 日消息，超频三 (CPS, Pccooler) 昨日宣布推出显卡供电预警盒 RP200。其支持六路独立电流监测、电流失衡预警、声光双重提醒等功能， 保障用户 12+4 Pin 供电安全 。     IT之家了解到，RP200 三维 67×37×25 (mm)，拥有立体条纹黑色机身，集成环形 R…",
+      "author": "",
+      "published": "2026-12-23T10:07:03+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
+    {
+      "id": "97fd3ef88fb51a88",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派早报：《塞尔达传说》真人电影预告公布等",
+      "link": "https://sspai.com/post/121293",
+      "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。",
+      "author": "少数派编辑部",
+      "published": "2026-12-23T08:18:43+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
+    {
+      "id": "ad8eb9d92a765f7d",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+      "link": "https://www.solidot.org/story?sid=86234",
+      "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的…",
+      "author": "",
+      "published": "2026-12-23T00:47:46+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    },
+    {
+      "id": "37b98a1605485bea",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "研究人员开发出最节能的大模型",
+      "link": "https://www.solidot.org/story?sid=86233",
+      "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27…",
+      "author": "",
+      "published": "2026-12-23T00:26:47+08:00",
+      "first_collected_at": "2026-12-23T10:29:18+08:00"
+    }
+  ]
+}
