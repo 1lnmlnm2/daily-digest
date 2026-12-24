@@ -1,8 +1,56 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T10:29:18+08:00",
-  "count": 6,
+  "updated_at": "2026-12-24T10:42:44+08:00",
+  "count": 10,
   "items": [
+    {
+      "id": "a994d9f467a84abb",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "循环神经网络又要回来了",
+      "link": "https://www.solidot.org/story?sid=86241",
+      "summary": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事…",
+      "author": "",
+      "published": "2026-12-23T23:16:11+08:00",
+      "first_collected_at": "2026-12-24T10:42:44+08:00"
+    },
+    {
+      "id": "098ccfdea5d89ef0",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+      "link": "https://sspai.com/post/120381",
+      "summary": "目标就是用来实现的。计划就是用来完成的。",
+      "author": "乔淼",
+      "published": "2026-12-23T17:31:30+08:00",
+      "first_collected_at": "2026-12-24T10:42:44+08:00"
+    },
+    {
+      "id": "0a92a27ffd623eed",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "PVE 曝出5项严重安全漏洞：仅有控制台权限，就可能接管宿主机",
+      "link": "https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/",
+      "summary": "使用 Proxmox VE（PVE）搭建家庭服务器、软路由、NAS 的同学，记得升级了。 （2026年度词汇，就是四个字：记得升级！） 2026 年 12 月 21 日至 22 日，开源虚拟化平台 P",
+      "author": "青小蛙",
+      "published": "2026-12-23T17:01:05+08:00",
+      "first_collected_at": "2026-12-24T10:42:44+08:00"
+    },
+    {
+      "id": "c08e7847bf828b65",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+      "link": "https://sspai.com/post/119597",
+      "summary": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。",
+      "author": "随便好啦",
+      "published": "2026-12-23T14:49:49+08:00",
+      "first_collected_at": "2026-12-24T10:42:44+08:00"
+    },
     {
       "id": "8d8604a5c4cf8f88",
       "source_id": "appinn",
