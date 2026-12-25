@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T10:37:57+08:00",
+  "count": 5,
+  "items": [
+    {
+      "id": "5a90d82732cff407",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "绿联推出 2026 充电宝以旧换新活动：品牌老用户至高可获 50% 优惠补贴",
+      "link": "https://www.ithome.com/1/047/324.htm",
+      "summary": "IT之家 12 月 25 日消息，绿联宣布启动“2026 绿联充电宝以旧换新”活动，本次活动自即日起持续至 2027 年 1 月 24 日结束，凡持有线上购买的非 2026 新国标（执行标准：GB 47372-2026）绿联充电宝用户，凭有效购买凭证即可参与，其他品牌充电宝用户同样可参与本次活动，每位用户限参与一次。…",
+      "author": "",
+      "published": "2026-12-25T10:34:50+08:00",
+      "first_collected_at": "2026-12-25T10:37:57+08:00"
+    },
+    {
+      "id": "f1fc293cac322700",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "广汽埃安 N60 新增车型 510 Pro 上市，限时焕新价 9.98 万元",
+      "link": "https://www.ithome.com/1/047/323.htm",
+      "summary": "IT之家 12 月 25 日消息，今天（25 日）上午，广汽埃安 AION N60 的新增车型 510 Pro 正式上市，官方指导价 10.98 万元，焕新价 9.98 万元。     埃安 N60 510 Pro 采用最新设计语言，车身前后均采用贯穿式灯带，配合 AION 品牌 Logo，进一步提升车辆辨识度。  新…",
+      "author": "",
+      "published": "2026-12-25T10:33:15+08:00",
+      "first_collected_at": "2026-12-25T10:37:57+08:00"
+    },
+    {
+      "id": "2a4d6c9662779811",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "link": "https://sspai.com/post/121513",
+      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等",
+      "author": "少数派编辑部",
+      "published": "2026-12-25T08:49:03+08:00",
+      "first_collected_at": "2026-12-25T10:37:57+08:00"
+    },
+    {
+      "id": "af301b5de6053e70",
+      "source_id": "ruanyifeng",
+      "source_name": "阮一峰的网络日志",
+      "category": "每周精选",
+      "title": "科技爱好者周刊（第 425 期）：数学末日",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。...",
+      "author": "阮一峰",
+      "published": "2026-12-25T08:21:46+08:00",
+      "first_collected_at": "2026-12-25T10:37:57+08:00"
+    },
+    {
+      "id": "e2d044872e6a4aa2",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "link": "https://www.solidot.org/story?sid=86251",
+      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处…",
+      "author": "",
+      "published": "2026-12-25T00:22:35+08:00",
+      "first_collected_at": "2026-12-25T10:37:57+08:00"
+    }
+  ]
+}
