@@ -1,8 +1,68 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T10:37:57+08:00",
-  "count": 5,
+  "updated_at": "2026-12-26T10:23:07+08:00",
+  "count": 11,
   "items": [
+    {
+      "id": "fc041c80140a875c",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "肯德基日本 1700 万 App 会员信息泄漏",
+      "link": "https://www.solidot.org/story?sid=86258",
+      "summary": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅…",
+      "author": "",
+      "published": "2026-12-25T23:09:44+08:00",
+      "first_collected_at": "2026-12-26T10:23:07+08:00"
+    },
+    {
+      "id": "43258a450327a42b",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "link": "https://sspai.com/post/121577",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、",
+      "author": "少数派编辑部",
+      "published": "2026-12-25T18:03:41+08:00",
+      "first_collected_at": "2026-12-26T10:23:07+08:00"
+    },
+    {
+      "id": "74d947de34bce7ec",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月25日",
+      "link": "https://www.appinn.com/eggs-christmas-2026/",
+      "summary": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
+      "author": "青小蛙",
+      "published": "2026-12-25T16:16:09+08:00",
+      "first_collected_at": "2026-12-26T10:23:07+08:00"
+    },
+    {
+      "id": "0c1da17c33e3d1e4",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "老牌磁盘空间分析工具 WizTree，14年后终于凑齐了 Windows、macOS 和 Linux 版本",
+      "link": "https://www.appinn.com/wiztree-26/",
+      "summary": "硬盘快满了，如何快速找到被谁占用了？在 Windows 下，WizTree 是青小蛙非常推荐的一款磁盘空间分析工具，老牌、稳定。它最大的特点就是快，通常只需要几秒钟，就能找出整个 NTFS 硬盘中最占",
+      "author": "青小蛙",
+      "published": "2026-12-25T15:55:43+08:00",
+      "first_collected_at": "2026-12-26T10:23:07+08:00"
+    },
+    {
+      "id": "b9c5ac8f9a9d5636",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "link": "https://sspai.com/post/121353",
+      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份",
+      "author": "程天冲",
+      "published": "2026-12-25T15:00:00+08:00",
+      "first_collected_at": "2026-12-26T10:23:07+08:00"
+    },
     {
       "id": "5a90d82732cff407",
       "source_id": "ithome",
@@ -26,6 +86,18 @@
       "author": "",
       "published": "2026-12-25T10:33:15+08:00",
       "first_collected_at": "2026-12-25T10:37:57+08:00"
+    },
+    {
+      "id": "0125e20ab5446c95",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "link": "https://sspai.com/post/119962",
+      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。",
+      "author": "随便好啦",
+      "published": "2026-12-25T10:24:53+08:00",
+      "first_collected_at": "2026-12-26T10:23:07+08:00"
     },
     {
       "id": "2a4d6c9662779811",
