@@ -1,8 +1,68 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T10:23:07+08:00",
-  "count": 3,
+  "updated_at": "2026-12-27T09:37:34+08:00",
+  "count": 8,
   "items": [
+    {
+      "id": "f1c56d53fb747624",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+      "link": "https://www.solidot.org/story?sid=86264",
+      "summary": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文…",
+      "author": "",
+      "published": "2026-12-26T21:41:55+08:00",
+      "first_collected_at": "2026-12-27T09:37:34+08:00"
+    },
+    {
+      "id": "de1393c722f7ded1",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "科学家发现幽门螺杆菌天然抗体",
+      "link": "https://www.solidot.org/story?sid=86263",
+      "summary": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学…",
+      "author": "",
+      "published": "2026-12-26T21:01:41+08:00",
+      "first_collected_at": "2026-12-27T09:37:34+08:00"
+    },
+    {
+      "id": "82c4adbb8a266c18",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+      "link": "https://www.appinn.com/viewrs/",
+      "summary": "如果你已经受够了 Windows 自带「照片」越来越慢的启动速度和动辄上百兆的内存占用，今天发现频道里开发者 pandaJS404 自荐的这款 ViewRS 值得立刻换上试试。@Appinn 现在，不",
+      "author": "青小蛙",
+      "published": "2026-12-26T15:46:04+08:00",
+      "first_collected_at": "2026-12-27T09:37:34+08:00"
+    },
+    {
+      "id": "2d005ab6e63afcf9",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+      "link": "https://www.appinn.com/gog-memoria-free/",
+      "summary": "GOG 冬季促销期间又来赛博领鸡蛋了。这次限时免费的是奇幻点击式解谜冒险游戏 《黑暗之眼：记忆 / Memoria》，领取后永久入库，而且是 GOG 一贯的 DRM-free（无数字版权加密） 版本。",
+      "author": "青小蛙",
+      "published": "2026-12-26T15:26:01+08:00",
+      "first_collected_at": "2026-12-27T09:37:34+08:00"
+    },
+    {
+      "id": "efb6c5092f152ff3",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "99 元，给新的一年留一点惊喜",
+      "link": "https://sspai.com/post/121563",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。",
+      "author": "什么陈",
+      "published": "2026-12-26T12:01:08+08:00",
+      "first_collected_at": "2026-12-27T09:37:34+08:00"
+    },
     {
       "id": "0f945cb5e503eb0e",
       "source_id": "ithome",

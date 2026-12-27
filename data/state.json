@@ -6,7 +6,7 @@
     "established_at": "2026-11-22T12:59:21+08:00",
     "suppressed_count": 26
   },
-  "updated_at": "2026-12-26T10:23:24+08:00",
+  "updated_at": "2026-12-27T09:37:52+08:00",
   "items": {
     "ddc942c524c1112b": {
       "source_id": "sspai",
@@ -4033,7 +4033,7 @@
       "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
       "published": "2026-12-25T08:21:46+08:00",
       "first_seen": "2026-12-25T10:37:57+08:00",
-      "last_seen": "2026-12-26T10:23:07+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
       "status": "notified",
       "notified_at": "2026-12-25T10:38:14+08:00",
       "suppressed_reason": null
@@ -4046,7 +4046,7 @@
       "link": "https://sspai.com/post/121577",
       "published": "2026-12-25T18:03:41+08:00",
       "first_seen": "2026-12-26T10:23:07+08:00",
-      "last_seen": "2026-12-26T10:23:07+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
       "status": "notified",
       "notified_at": "2026-12-26T10:23:24+08:00",
       "suppressed_reason": null
@@ -4059,7 +4059,7 @@
       "link": "https://sspai.com/post/121353",
       "published": "2026-12-25T15:00:00+08:00",
       "first_seen": "2026-12-26T10:23:07+08:00",
-      "last_seen": "2026-12-26T10:23:07+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
       "status": "notified",
       "notified_at": "2026-12-26T10:23:24+08:00",
       "suppressed_reason": null
@@ -4141,18 +4141,109 @@
       "status": "notified",
       "notified_at": "2026-12-26T10:23:24+08:00",
       "suppressed_reason": null
+    },
+    "efb6c5092f152ff3": {
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "99 元，给新的一年留一点惊喜",
+      "link": "https://sspai.com/post/121563",
+      "published": "2026-12-26T12:01:08+08:00",
+      "first_seen": "2026-12-27T09:37:34+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-27T09:37:52+08:00",
+      "suppressed_reason": null
+    },
+    "9ab3cae98a773f03": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等",
+      "link": "https://www.ithome.com/1/048/022.htm",
+      "published": "2026-12-27T09:26:17+08:00",
+      "first_seen": "2026-12-27T09:37:34+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-27T09:37:52+08:00",
+      "suppressed_reason": null
+    },
+    "ec48744d41139f60": {
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用",
+      "link": "https://www.ithome.com/1/048/021.htm",
+      "published": "2026-12-27T09:25:44+08:00",
+      "first_seen": "2026-12-27T09:37:34+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-27T09:37:52+08:00",
+      "suppressed_reason": null
+    },
+    "f1c56d53fb747624": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+      "link": "https://www.solidot.org/story?sid=86264",
+      "published": "2026-12-26T21:41:55+08:00",
+      "first_seen": "2026-12-27T09:37:34+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-27T09:37:52+08:00",
+      "suppressed_reason": null
+    },
+    "de1393c722f7ded1": {
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "科学家发现幽门螺杆菌天然抗体",
+      "link": "https://www.solidot.org/story?sid=86263",
+      "published": "2026-12-26T21:01:41+08:00",
+      "first_seen": "2026-12-27T09:37:34+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-27T09:37:52+08:00",
+      "suppressed_reason": null
+    },
+    "82c4adbb8a266c18": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "ViewRS：赶快卸载 Windows 自带照片！Rust 打造，16MB 开源看图神器，双击秒开[Win/macOS/Linux]",
+      "link": "https://www.appinn.com/viewrs/",
+      "published": "2026-12-26T15:46:04+08:00",
+      "first_seen": "2026-12-27T09:37:34+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-27T09:37:52+08:00",
+      "suppressed_reason": null
+    },
+    "2d005ab6e63afcf9": {
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+      "link": "https://www.appinn.com/gog-memoria-free/",
+      "published": "2026-12-26T15:26:01+08:00",
+      "first_seen": "2026-12-27T09:37:34+08:00",
+      "last_seen": "2026-12-27T09:37:34+08:00",
+      "status": "notified",
+      "notified_at": "2026-12-27T09:37:52+08:00",
+      "suppressed_reason": null
     }
   },
   "sources": {
     "sspai": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-26T10:23:07+08:00",
+      "last_success_at": "2026-12-27T09:37:34+08:00",
       "last_failure_at": "2026-11-21T23:47:30+08:00",
       "last_alert_at": "2026-11-21T23:47:44+08:00",
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-26T10:23:07+08:00",
+      "last_attempt_at": "2026-12-27T09:37:34+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": "2026-11-21T23:47:44+08:00",
@@ -4160,13 +4251,13 @@
     },
     "ithome": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-26T10:23:07+08:00",
+      "last_success_at": "2026-12-27T09:37:34+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-26T10:23:07+08:00",
+      "last_attempt_at": "2026-12-27T09:37:34+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -4174,13 +4265,13 @@
     },
     "solidot": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-26T10:23:07+08:00",
+      "last_success_at": "2026-12-27T09:37:34+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-26T10:23:07+08:00",
+      "last_attempt_at": "2026-12-27T09:37:34+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -4188,13 +4279,13 @@
     },
     "appinn": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-26T10:23:07+08:00",
+      "last_success_at": "2026-12-27T09:37:34+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-26T10:23:07+08:00",
+      "last_attempt_at": "2026-12-27T09:37:34+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -4202,13 +4293,13 @@
     },
     "ruanyifeng": {
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-26T10:23:07+08:00",
+      "last_success_at": "2026-12-27T09:37:34+08:00",
       "last_failure_at": null,
       "last_alert_at": null,
       "alert_active": false,
       "status": "ok",
       "last_error": null,
-      "last_attempt_at": "2026-12-26T10:23:07+08:00",
+      "last_attempt_at": "2026-12-27T09:37:34+08:00",
       "alert_open": false,
       "last_status": "ok",
       "alert_last_attempt_at": null,
@@ -4216,8 +4307,8 @@
     }
   },
   "last_run": {
-    "at": "2026-12-26T10:23:07+08:00",
-    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/51883433068",
+    "at": "2026-12-27T09:37:34+08:00",
+    "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/52039054312",
     "event": "schedule",
     "manual_dispatch": false,
     "push_mode": "on",
@@ -4236,8 +4327,8 @@
     "run_url": "https://github.com/1lnmlnm2/daily-digest/actions/runs/44921031669"
   },
   "last_notify": {
-    "at": "2026-12-26T10:23:24+08:00",
-    "count": 8,
+    "at": "2026-12-27T09:37:52+08:00",
+    "count": 7,
     "reason": "ok"
   }
 }

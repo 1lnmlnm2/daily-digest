@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T09:37:34+08:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "9ab3cae98a773f03",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "任天堂 PlayStation 原型机失传文件被找到，含完整 SDK、BIOS 镜像等",
+      "link": "https://www.ithome.com/1/048/022.htm",
+      "summary": "IT之家 12 月 27 日消息，Limited Run Games 创始人乔什 · 费尔赫斯特（Josh Fairhurst）本周二在 X 平台透露，游戏工作室 Screaming Villains 创始人泰勒 · 霍格尔（Tyler Hogle）发现了一批与“任天堂 PlayStation”原型机有关的失传文件。…",
+      "author": "",
+      "published": "2026-12-27T09:26:17+08:00",
+      "first_collected_at": "2026-12-27T09:37:34+08:00"
+    },
+    {
+      "id": "ec48744d41139f60",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "全新 Linux 桌面环境 Sinty Desktop 开放测试：基于 Wayland 构建、提供 52 款自带应用",
+      "link": "https://www.ithome.com/1/048/021.htm",
+      "summary": "IT之家 12 月 27 日消息，据外媒 Linuxiac 报道，由 Vanilla OS 和 Bottles 项目创作者 Mirko Brombin 开发的新款 Linux 桌面环境 Sinty Desktop 现已开放测试，相应项目基于 Wayland 构建，使用 Foundation 编程语言编写，支持 Arch…",
+      "author": "",
+      "published": "2026-12-27T09:25:44+08:00",
+      "first_collected_at": "2026-12-27T09:37:34+08:00"
+    }
+  ]
+}
