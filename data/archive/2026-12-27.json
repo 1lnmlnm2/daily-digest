@@ -1,8 +1,56 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T09:37:34+08:00",
-  "count": 2,
+  "updated_at": "2026-12-28T10:12:41+08:00",
+  "count": 6,
   "items": [
+    {
+      "id": "f3c6b1378455735d",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+      "link": "https://www.solidot.org/story?sid=86270",
+      "summary": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和…",
+      "author": "",
+      "published": "2026-12-27T21:06:12+08:00",
+      "first_collected_at": "2026-12-28T10:12:41+08:00"
+    },
+    {
+      "id": "7f20c0597568be56",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二",
+      "link": "https://www.appinn.com/obsidian-2026/",
+      "summary": "Obsidian 官方发布了2026 年度用户调查结果。 今年 10 月，Obsidian 问了大家平时用什么设备记笔记、装了多少个插件、有没有用上 AI。报告里一共展示了 3785 人的回答。 Ob",
+      "author": "青小蛙",
+      "published": "2026-12-27T20:17:20+08:00",
+      "first_collected_at": "2026-12-28T10:12:41+08:00"
+    },
+    {
+      "id": "e543a9c74f1ae9eb",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+      "link": "https://www.solidot.org/story?sid=86269",
+      "summary": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去…",
+      "author": "",
+      "published": "2026-12-27T20:07:29+08:00",
+      "first_collected_at": "2026-12-28T10:12:41+08:00"
+    },
+    {
+      "id": "3cb30154ca768852",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "link": "https://sspai.com/post/121442",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己",
+      "author": "玉树芝兰",
+      "published": "2026-12-27T15:30:07+08:00",
+      "first_collected_at": "2026-12-28T10:12:41+08:00"
+    },
     {
       "id": "9ab3cae98a773f03",
       "source_id": "ithome",
