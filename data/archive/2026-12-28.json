@@ -1,8 +1,68 @@
 {
   "date": "2026-12-28",
-  "updated_at": "2026-12-28T10:12:41+08:00",
-  "count": 4,
+  "updated_at": "2026-12-29T12:14:11+08:00",
+  "count": 9,
   "items": [
+    {
+      "id": "e18924776e821d8c",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "OpenSSH 10.7 释出",
+      "link": "https://www.solidot.org/story?sid=86280",
+      "summary": "OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥…",
+      "author": "",
+      "published": "2026-12-28T23:54:00+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
+    {
+      "id": "f584c10c4cf3c025",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "科学家识别蜜蜂食物中缺少的营养",
+      "link": "https://www.solidot.org/story?sid=86279",
+      "summary": "气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。在这些营养素中，被称为甾醇（sterols）的脂类化合物蜜蜂无法自身合成，必须从食物中获取。当天然花粉匮乏时，养蜂人会提供人工食物，但这些人工食物缺乏…",
+      "author": "",
+      "published": "2026-12-28T23:26:19+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
+    {
+      "id": "086362343d7f98ef",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "知名种子站 EZTV 遭入侵：抽查 500 条下载链接，498 条指向恶意软件",
+      "link": "https://www.appinn.com/eztv-hacked-malware/",
+      "summary": "如果你最近使用过 EZTV 下载美剧，请检查一下下载的文件。例如原本应该是视频的文件变成了 ZIP 压缩包，千万不要运行里面的程序。 这家拥有约 20 年历史的知名影视种子站 EZTV 遭遇黑客入侵，",
+      "author": "青小蛙",
+      "published": "2026-12-28T20:38:43+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
+    {
+      "id": "884530031adcb977",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派评 | 近期值得关注的 App",
+      "link": "https://sspai.com/post/121804",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+      "author": "少数派编辑部",
+      "published": "2026-12-28T18:03:12+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
+    {
+      "id": "7782336bb048bfd0",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "17年后，还有人找他要这款 Windows 小工具，他干脆开源了｜壁纸月历",
+      "link": "https://www.appinn.com/desktopwallpaper-3-26/",
+      "summary": "这个故事有点久：17 年前，青小蛙介绍过一款叫壁纸月历的小软件。 没想到，这些年，作者还会时不时回到小众软件，看看那篇文章下面有没有新的留言。 上周六，青小蛙收到了他发来的邮件，标题是《壁纸月历重出江",
+      "author": "青小蛙",
+      "published": "2026-12-28T17:24:39+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
     {
       "id": "e93cf6d599c6c217",
       "source_id": "ithome",

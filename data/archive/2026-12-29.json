@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T12:14:11+08:00",
+  "count": 4,
+  "items": [
+    {
+      "id": "c1b8b3419ae0b761",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "摩尔线程 MTT S180 敦煌限定典藏版显卡亮相：掐丝珐琅工艺，每张卡耗费 200 克白银",
+      "link": "https://www.ithome.com/1/048/987.htm",
+      "summary": "IT之家 12 月 29 日现场消息，在今日的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）中，摩尔线程展示了一款  MTT S180 敦煌限定典藏版显卡 。     IT之家在大会现场获悉，这款显卡的装饰部分采用掐丝珐琅工艺，由工艺美术大师熊松涛打造， 每一张卡大概要耗费 200 克白银 ，通过 1…",
+      "author": "",
+      "published": "2026-12-29T12:04:03+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
+    {
+      "id": "a0e4a80fbb594708",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+      "link": "https://www.ithome.com/1/048/978.htm",
+      "summary": "IT之家 12 月 29 日消息，近日，多名用户发现 Anthropic 在 Claude Desktop 应用程序中收集大量个人数据，该公司后续回应称系列措施是针对部分账号进行的反滥用测试，目前已关闭。     如今 Anthropic 在官网承认，iOS 版和 Android 版 Claude 应用程序也存在过类似…",
+      "author": "",
+      "published": "2026-12-29T11:58:37+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
+    {
+      "id": "99edfb9fe46efe48",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+      "link": "https://sspai.com/post/120982",
+      "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。",
+      "author": "JasonGO",
+      "published": "2026-12-29T10:39:23+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    },
+    {
+      "id": "ab172da2132bf2cf",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "link": "https://sspai.com/post/121835",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo",
+      "author": "少数派编辑部",
+      "published": "2026-12-29T08:26:12+08:00",
+      "first_collected_at": "2026-12-29T12:14:11+08:00"
+    }
+  ]
+}
