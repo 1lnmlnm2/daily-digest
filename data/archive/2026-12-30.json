@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T10:44:37+08:00",
+  "count": 4,
+  "items": [
+    {
+      "id": "a4f883dc517a7339",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "号称“小平板、更是大手机”：荣耀 X10 Note 开售，国补到手价 1614.15 元起",
+      "link": "https://www.ithome.com/1/049/482.htm",
+      "summary": "IT之家 12 月 30 日消息，荣耀平板 X10 Note 于今天（30 日）上午正式开售，新品国补到手价 1614.15 元起，官方将其定位为“小平板，更是大手机”。    6GB RAM + 128GB 存储空间：1899 元（国补到手价 1614.15 元）    6GB RAM+256GB 存储空间：2099…",
+      "author": "",
+      "published": "2026-12-30T10:19:21+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
+    {
+      "id": "b2e643a006bb0551",
+      "source_id": "ithome",
+      "source_name": "IT之家",
+      "category": "科技资讯",
+      "title": "七彩虹 1kg 轻薄本源 Air 14 Pro 开卖：搭载 Ultra 7 256V，6299 元起",
+      "link": "https://www.ithome.com/1/049/481.htm",
+      "summary": "IT之家 12 月 30 日消息，七彩虹 (Colorful) 此前上架的源 Air 14 Pro 轻薄笔记本电脑现已正式开售。其基于英特尔酷睿 Ultra 7 处理器 256V，集成 16GB 内存， 512GB 存储款 6,299 元 、 1TB 存储款 6,699 元 。             京东  七彩虹…",
+      "author": "",
+      "published": "2026-12-30T10:18:40+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
+    {
+      "id": "fdb2565e4f9eb6f0",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+      "link": "https://sspai.com/post/121914",
+      "summary": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。",
+      "author": "少数派编辑部",
+      "published": "2026-12-30T07:54:14+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
+    {
+      "id": "028e1781d008abcd",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "世界最大光学望远镜完成首次圆顶半圈转动",
+      "link": "https://www.solidot.org/story?sid=86292",
+      "summary": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体…",
+      "author": "",
+      "published": "2026-12-30T00:00:01+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    }
+  ]
+}

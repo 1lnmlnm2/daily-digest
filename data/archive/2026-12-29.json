@@ -1,8 +1,68 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T12:14:11+08:00",
-  "count": 4,
+  "updated_at": "2026-12-30T10:44:37+08:00",
+  "count": 9,
   "items": [
+    {
+      "id": "24c028fa287ae462",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+      "link": "https://www.solidot.org/story?sid=86291",
+      "summary": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与…",
+      "author": "",
+      "published": "2026-12-29T23:02:49+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
+    {
+      "id": "9e2f90b6dfd6273f",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "14MB，3.9GB 文件秒开：开源编辑器 Winc 0.4 发布",
+      "link": "https://www.appinn.com/winc/",
+      "summary": "Winc 大概是 2026 年底的一个惊喜。青小蛙已经不止一次听到有同学评价这款编辑器了：快、快、快。 而且，我也已经用它替代了记事本、VS Code，在 Windows 与 macOS 都用上了。",
+      "author": "青小蛙",
+      "published": "2026-12-29T17:27:17+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
+    {
+      "id": "aca038bf46d58a43",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "link": "https://sspai.com/post/121846",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递",
+      "author": "Matrix机器人",
+      "published": "2026-12-29T17:03:00+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
+    {
+      "id": "b70d60d05f578a52",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "《仙剑奇侠传 98 柔情版》第三方高清重制版｜Windows",
+      "link": "https://www.appinn.com/pal98-hd-windows/",
+      "summary": "前几天推荐的《28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩》之后，意料之中大家反馈最多的就是：为什么一款 PC 游戏的高清重制版不支持 Windows？ 但是啊，",
+      "author": "青小蛙",
+      "published": "2026-12-29T14:55:45+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
+    {
+      "id": "0358436c59d9d364",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+      "link": "https://sspai.com/post/121807",
+      "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。",
+      "author": "少数派编辑部",
+      "published": "2026-12-29T14:23:05+08:00",
+      "first_collected_at": "2026-12-30T10:44:37+08:00"
+    },
     {
       "id": "c1b8b3419ae0b761",
       "source_id": "ithome",
