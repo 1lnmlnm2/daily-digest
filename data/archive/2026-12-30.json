@@ -1,8 +1,56 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T10:44:37+08:00",
-  "count": 4,
+  "updated_at": "2026-12-31T10:48:34+08:00",
+  "count": 8,
   "items": [
+    {
+      "id": "2975663323970a2b",
+      "source_id": "solidot",
+      "source_name": "Solidot 奇客",
+      "category": "科技资讯",
+      "title": "SpaceX 计划建造月球通信网络",
+      "link": "https://www.solidot.org/story?sid=86300",
+      "summary": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 28…",
+      "author": "",
+      "published": "2026-12-30T23:40:32+08:00",
+      "first_collected_at": "2026-12-31T10:48:34+08:00"
+    },
+    {
+      "id": "1addefb41b9cf8b7",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "glibc 曝出潜伏 26 年的漏洞，我的 5 套 Linux 系统竟然都已修复完成｜CVE-2026-136270",
+      "link": "https://www.appinn.com/glibc-cve-2026-136270/",
+      "summary": "昨天，安全研究团队 Wakefield 公布了一个 Linux 高危漏洞（CVE-2026-136270），普通用户有可能在不知道 root 密码的情况下，直接获得系统最高权限。 漏洞出现在 Linu",
+      "author": "青小蛙",
+      "published": "2026-12-30T17:04:08+08:00",
+      "first_collected_at": "2026-12-31T10:48:34+08:00"
+    },
+    {
+      "id": "5ad2f2441491835b",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+      "link": "https://sspai.com/post/121517",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点",
+      "author": "一群小羊说",
+      "published": "2026-12-30T17:00:14+08:00",
+      "first_collected_at": "2026-12-31T10:48:34+08:00"
+    },
+    {
+      "id": "b445220307d49f0d",
+      "source_id": "sspai",
+      "source_name": "少数派",
+      "category": "科技资讯",
+      "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+      "link": "https://sspai.com/post/121770",
+      "summary": "分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。",
+      "author": "少数派编辑部",
+      "published": "2026-12-30T15:00:00+08:00",
+      "first_collected_at": "2026-12-31T10:48:34+08:00"
+    },
     {
       "id": "a4f883dc517a7339",
       "source_id": "ithome",
