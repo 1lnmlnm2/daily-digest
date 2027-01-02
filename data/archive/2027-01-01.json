@@ -1,8 +1,20 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T10:47:13+08:00",
-  "count": 3,
+  "updated_at": "2027-01-02T10:43:25+08:00",
+  "count": 4,
   "items": [
+    {
+      "id": "edef473bf979b3ac",
+      "source_id": "appinn",
+      "source_name": "小众软件",
+      "category": "实用工具",
+      "title": "复古 BASIC：在浏览器里重返 1991 年，写几行代码",
+      "link": "https://www.appinn.com/qbasically/",
+      "summary": "还记得蓝底白字的 QBasic 吗？ 对于不少老用户来说，BASIC 是他们接触的第一门编程语言。那时候不需要安装一大堆开发工具，写上几行代码，按下 F5，就能让电脑做点什么。 如今，有开发者将这套",
+      "author": "青小蛙",
+      "published": "2027-01-01T19:26:34+08:00",
+      "first_collected_at": "2027-01-02T10:43:25+08:00"
+    },
     {
       "id": "081ea0c980360a58",
       "source_id": "ithome",
